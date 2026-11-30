@@ -1,0 +1,24 @@
+# Python environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Local credentials: never commit OAuth tokens, API keys, or downloaded client secrets
+.env
+.env.*
+*oauth*.json
+*client_secret*.json
+*drive_token*.json
+
+# Local or generated scientific data and model checkpoints
+/cbs-data/
+/data/
+*.fits
+*.fits.gz
+*.npy
+*.npz
+*.pt
+*.joblib

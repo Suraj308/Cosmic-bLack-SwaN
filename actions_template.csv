@@ -1,0 +1,4 @@
+action_id,start_time_days,duration_days,cadence_days,photometric_noise
+followup_A,27.0,2.0,0.0104,0.001
+followup_B,27.0,7.0,0.0104,0.001
+
