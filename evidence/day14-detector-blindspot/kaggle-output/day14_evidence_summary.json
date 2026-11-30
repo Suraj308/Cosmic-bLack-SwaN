@@ -1,0 +1,184 @@
+{
+  "run": {
+    "injections": 58720,
+    "background_sources_sampled": 3670,
+    "train_unique_sources": 11010,
+    "calibration_unique_sources": 3670,
+    "test_unique_sources": 3670,
+    "evaluation_protocol": "same source-disjoint 60/20/20 split and frozen calibration-source 99th percentile as the Day 14 injection implementation; scoring batched for speed",
+    "frozen_threshold_baseline_quantile": 0.99,
+    "threshold_score": 0.15360632721688075,
+    "injection_families": [
+      "eclipse",
+      "flare",
+      "periodic",
+      "step_artifact"
+    ],
+    "amplitudes_sigma": [
+      1.0,
+      2.0,
+      4.0,
+      8.0
+    ],
+    "grouping": [
+      "sector",
+      "camera",
+      "ccd",
+      "injection_family",
+      "amplitude_sigma"
+    ],
+    "map_file": "/kaggle/working/day14-detector-blindspot/results/day14_detector_blindspot_map.csv",
+    "scoring_batch_size": 2048,
+    "scoring_seconds": 193.8525094985962,
+    "caveat": "Sensitivity maps cover these injected templates and sampled held-out sector/camera/CCD backgrounds; they are not a full instrument blind-spot or pixel-level validation."
+  },
+  "fine_map": {
+    "sector_camera_ccd_locations_with_test_sources": 660,
+    "full_feature_dataset_sector_camera_ccd_locations": 689,
+    "sector_camera_ccd_family_amplitude_bins": 10560,
+    "bins_with_fewer_than_10_injections": 9296,
+    "fraction_bins_with_fewer_than_10_injections": 0.8803030303030303,
+    "per_location_heldout_count_min": 1,
+    "per_location_heldout_count_median": 4.0,
+    "per_location_heldout_count_max": 54
+  },
+  "camera_ccd_pooled": {
+    "camera_ccd_cells": 16,
+    "heldout_sources_per_cell_min": 168,
+    "heldout_sources_per_cell_median": 227.0,
+    "heldout_sources_per_cell_max": 301,
+    "sensitivity_table": "day14_camera_ccd_sensitivity.csv",
+    "coverage_table": "day14_camera_ccd_coverage.csv"
+  },
+  "overall_recovery": [
+    {
+      "injection_family": "eclipse",
+      "amplitude_sigma": 1.0,
+      "injections": 3670,
+      "recall": 0.0108991826,
+      "recall_wilson95_low": 0.0080144554,
+      "recall_wilson95_high": 0.0148067413
+    },
+    {
+      "injection_family": "eclipse",
+      "amplitude_sigma": 2.0,
+      "injections": 3670,
+      "recall": 0.0128065395,
+      "recall_wilson95_low": 0.0096446053,
+      "recall_wilson95_high": 0.0169873166
+    },
+    {
+      "injection_family": "eclipse",
+      "amplitude_sigma": 4.0,
+      "injections": 3670,
+      "recall": 0.027520436,
+      "recall_wilson95_low": 0.0227014518,
+      "recall_wilson95_high": 0.0333274926
+    },
+    {
+      "injection_family": "eclipse",
+      "amplitude_sigma": 8.0,
+      "injections": 3670,
+      "recall": 0.5324250681,
+      "recall_wilson95_low": 0.5162571024,
+      "recall_wilson95_high": 0.5485252249
+    },
+    {
+      "injection_family": "flare",
+      "amplitude_sigma": 1.0,
+      "injections": 3670,
+      "recall": 0.0111716621,
+      "recall_wilson95_low": 0.0082459167,
+      "recall_wilson95_high": 0.0151196693
+    },
+    {
+      "injection_family": "flare",
+      "amplitude_sigma": 2.0,
+      "injections": 3670,
+      "recall": 0.0133514986,
+      "recall_wilson95_low": 0.0101142604,
+      "recall_wilson95_high": 0.0176064401
+    },
+    {
+      "injection_family": "flare",
+      "amplitude_sigma": 4.0,
+      "injections": 3670,
+      "recall": 0.0474114441,
+      "recall_wilson95_low": 0.0409964221,
+      "recall_wilson95_high": 0.0547729416
+    },
+    {
+      "injection_family": "flare",
+      "amplitude_sigma": 8.0,
+      "injections": 3670,
+      "recall": 0.8585831063,
+      "recall_wilson95_low": 0.8469343709,
+      "recall_wilson95_high": 0.869481955
+    },
+    {
+      "injection_family": "periodic",
+      "amplitude_sigma": 1.0,
+      "injections": 3670,
+      "recall": 0.014986376,
+      "recall_wilson95_low": 0.011532145,
+      "recall_wilson95_high": 0.0194548914
+    },
+    {
+      "injection_family": "periodic",
+      "amplitude_sigma": 2.0,
+      "injections": 3670,
+      "recall": 0.1217983651,
+      "recall_wilson95_low": 0.1116108134,
+      "recall_wilson95_high": 0.1327768307
+    },
+    {
+      "injection_family": "periodic",
+      "amplitude_sigma": 4.0,
+      "injections": 3670,
+      "recall": 1.0,
+      "recall_wilson95_low": 0.9989543755,
+      "recall_wilson95_high": 1.0
+    },
+    {
+      "injection_family": "periodic",
+      "amplitude_sigma": 8.0,
+      "injections": 3670,
+      "recall": 1.0,
+      "recall_wilson95_low": 0.9989543755,
+      "recall_wilson95_high": 1.0
+    },
+    {
+      "injection_family": "step_artifact",
+      "amplitude_sigma": 1.0,
+      "injections": 3670,
+      "recall": 0.0144414169,
+      "recall_wilson95_low": 0.0110581134,
+      "recall_wilson95_high": 0.0188401444
+    },
+    {
+      "injection_family": "step_artifact",
+      "amplitude_sigma": 2.0,
+      "injections": 3670,
+      "recall": 0.0564032698,
+      "recall_wilson95_low": 0.0493927953,
+      "recall_wilson95_high": 0.0643414155
+    },
+    {
+      "injection_family": "step_artifact",
+      "amplitude_sigma": 4.0,
+      "injections": 3670,
+      "recall": 0.9689373297,
+      "recall_wilson95_low": 0.9628157093,
+      "recall_wilson95_high": 0.9740782853
+    },
+    {
+      "injection_family": "step_artifact",
+      "amplitude_sigma": 8.0,
+      "injections": 3670,
+      "recall": 1.0,
+      "recall_wilson95_low": 0.9989543755,
+      "recall_wilson95_high": 1.0
+    }
+  ],
+  "interpretation": "The source-disjoint detector sensitivity run completed. Fine sector-camera-CCD bins are sparse; pooled camera/CCD estimates improve precision but still describe feature-sequence synthetic injections, not full pixel-level detector physics or real-catalog FDR."
+}

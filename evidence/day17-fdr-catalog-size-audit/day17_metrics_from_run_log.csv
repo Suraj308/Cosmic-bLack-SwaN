@@ -1,0 +1,9 @@
+catalog_size,q_target,parent_replicates,subcatalogs_per_parent,mean_FDR,FDR_cluster_bootstrap_95_low,FDR_cluster_bootstrap_95_high,mean_injection_power,power_cluster_bootstrap_95_low,power_cluster_bootstrap_95_high,mean_discoveries_per_catalog,fraction_subcatalogs_with_any_discovery,empirical_mean_FDR_at_or_below_q
+50,0.05,100,20,0.006,0.003081,0.009583,0.0434,0.0361,0.051103,0.2305,0.1075,True
+50,0.1,100,20,0.023167,0.015458,0.031626,0.1182,0.108298,0.1284,0.631,0.4865,True
+100,0.05,100,20,0.001367,0.00045,0.002692,0.01075,0.0073,0.0147,0.1135,0.0265,True
+100,0.1,100,20,0.02013,0.012276,0.029285,0.0795,0.070599,0.0885,0.8465,0.348,True
+200,0.05,100,20,0.0,0.0,0.0,0.0006,0.0,0.0014,0.012,0.0015,True
+200,0.1,100,20,0.007064,0.003768,0.010977,0.04575,0.037075,0.0545,0.947,0.2125,True
+500,0.05,100,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,True
+500,0.1,100,1,0.001818,0.0,0.005455,0.004,0.0,0.0102,0.22,0.02,True

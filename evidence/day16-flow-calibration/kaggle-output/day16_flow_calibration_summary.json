@@ -1,0 +1,46 @@
+{
+  "created_utc": "2026-11-16T18:27:16.326748+00:00",
+  "method": "conditional RealNVP plus split conformalized quantile intervals",
+  "split_by": "unique parameter_id groups: 70% train, 10% validation, 10% calibration, 10% untouched test",
+  "nominal_interval_coverage": 0.9,
+  "alpha": 0.1,
+  "posterior_draws_per_case_for_quantiles": 256,
+  "device": "cuda:0",
+  "families": {
+    "binary": {
+      "source_simulation_dir": "/kaggle/input/notebooks/urajkaushik/cosmic-swan-bayesian/day7-physics-20261015T164004Z-37bf8b/simulations/binary",
+      "unique_parameter_draws": 100000,
+      "train_groups": 70000,
+      "validation_groups": 10000,
+      "calibration_groups": 10000,
+      "test_groups": 10000,
+      "best_epoch": 4,
+      "best_validation_nll": 7.914365291595459,
+      "epochs_run": 12,
+      "posterior_draws_per_calibration_or_test_case": 256,
+      "seconds": 57.36226177215576,
+      "checkpoint": "/kaggle/working/day16-flow-calibration/binary_conditional_realnvp.pt"
+    },
+    "zeeman": {
+      "source_simulation_dir": "/kaggle/input/notebooks/urajkaushik/cosmic-swan-bayesian/day7-physics-20261015T164004Z-37bf8b/simulations/zeeman",
+      "unique_parameter_draws": 100000,
+      "train_groups": 70000,
+      "validation_groups": 10000,
+      "calibration_groups": 10000,
+      "test_groups": 10000,
+      "best_epoch": 9,
+      "best_validation_nll": -2.7950377464294434,
+      "epochs_run": 17,
+      "posterior_draws_per_calibration_or_test_case": 256,
+      "seconds": 59.97635078430176,
+      "checkpoint": "/kaggle/working/day16-flow-calibration/zeeman_conditional_realnvp.pt"
+    }
+  },
+  "per_parameter_results": "day16_flow_calibration_by_parameter.csv",
+  "interpretation": [
+    "Conformal corrections are fit only on parameter groups excluded from model fitting and early stopping; final coverage is measured on a separate untouched test split.",
+    "Marginal coverage applies to exchangeable synthetic simulator cases under the tested prior and split; it does not establish conditional coverage at every signal strength or real-star calibration.",
+    "Compare conformal interval coverage with its width increase; wider intervals trade precision for coverage.",
+    "This notebook uses the saved Day 7 simulators and does not regenerate simulations or run NUTS."
+  ]
+}

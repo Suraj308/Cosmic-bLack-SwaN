@@ -1,0 +1,24 @@
+{
+  "created_utc": "2026-11-18T14:22:57.075227+00:00",
+  "source_id": "11521787",
+  "run_status": "completed_with_catalog_warning",
+  "features_input": "/kaggle/input/notebooks/urajkaushik/cosmic-20000-swan-v2/cbs-data/features.csv",
+  "mast_status": "query_succeeded",
+  "gaia_status": "query_failed",
+  "pixel_products_downloaded": 2,
+  "pixel_products_audited": 2,
+  "gaia_rows_returned": null,
+  "outputs": [
+    "/kaggle/working/day18-target-pixel-audit-gaia-retry/day18_target_pixel_audit.json",
+    "/kaggle/working/day18-target-pixel-audit-gaia-retry/day18_target_pixel_summary.csv",
+    "/kaggle/working/day18-target-pixel-audit-gaia-retry/day18_gaia_neighbors.csv",
+    "/kaggle/working/day18-target-pixel-audit-gaia-retry/day18_target_pixel_summary.json",
+    "/kaggle/working/day18-target-pixel-audit-gaia-retry/day18_target_pixel_cutouts.png"
+  ],
+  "interpretation_limits": [
+    "The optimal aperture uses TESS APERTURE bit value 2; flux fractions are screening proxies, not calibrated contamination probabilities.",
+    "Gaia completeness, WCS, PRF wings, and the TIC-to-Gaia association require human review.",
+    "A failed MAST or VizieR request is not evidence that there are no contaminants.",
+    "This one-target audit is not a complete pixel-level detector blind-spot survey."
+  ]
+}

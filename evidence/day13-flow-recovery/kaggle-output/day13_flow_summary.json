@@ -1,0 +1,134 @@
+{
+  "created_utc": "2026-11-15T18:21:15.560825+00:00",
+  "validation_design": "80/10/10 grouped by parameter_id; early stopping on validation NLL; interval coverage on untouched test parameter draws",
+  "prior_day7_coverage_reference": {
+    "binary": {
+      "period_days": 0.616,
+      "phase": 0.593,
+      "depth_primary": 0.702,
+      "depth_ratio": 0.678,
+      "duration_fraction": 0.714,
+      "ellipsoidal_amplitude": 0.597,
+      "reflection_amplitude": 0.715,
+      "noise_sigma": 0.679
+    },
+    "zeeman": {
+      "field_gauss": 0.75,
+      "radial_velocity_km_s": 0.796,
+      "line_depth": 0.779,
+      "line_sigma_angstrom": 0.772,
+      "noise_sigma": 0.81
+    }
+  },
+  "flow_results": {
+    "binary": {
+      "parameter_draws_unique": 100000,
+      "training_records": 80000,
+      "validation_records": 10000,
+      "test_records": 10000,
+      "best_epoch": 3,
+      "best_validation_nll": 12.569670677185059,
+      "epochs_run": 9,
+      "heldout_interval_coverage": {
+        "period_days": {
+          "interval_50_empirical_coverage": 0.483,
+          "interval_90_empirical_coverage": 0.882,
+          "median_90_interval_width": 3.0671404101590602,
+          "median_90_width_fraction_of_prior_range": 0.2377628224929504
+        },
+        "phase": {
+          "interval_50_empirical_coverage": 0.436,
+          "interval_90_empirical_coverage": 0.862,
+          "median_90_interval_width": 0.7399287106469272,
+          "median_90_width_fraction_of_prior_range": 0.7399287106469272
+        },
+        "depth_primary": {
+          "interval_50_empirical_coverage": 0.525,
+          "interval_90_empirical_coverage": 0.888,
+          "median_90_interval_width": 0.11077086552977561,
+          "median_90_width_fraction_of_prior_range": 0.24725639627182056
+        },
+        "depth_ratio": {
+          "interval_50_empirical_coverage": 0.5,
+          "interval_90_empirical_coverage": 0.863,
+          "median_90_interval_width": 0.8277217410504818,
+          "median_90_width_fraction_of_prior_range": 0.8277217410504818
+        },
+        "duration_fraction": {
+          "interval_50_empirical_coverage": 0.519,
+          "interval_90_empirical_coverage": 0.886,
+          "median_90_interval_width": 0.046770448749884966,
+          "median_90_width_fraction_of_prior_range": 0.4066995543468258
+        },
+        "ellipsoidal_amplitude": {
+          "interval_50_empirical_coverage": 0.506,
+          "interval_90_empirical_coverage": 0.867,
+          "median_90_interval_width": 0.017367140980786643,
+          "median_90_width_fraction_of_prior_range": 0.8683570490393321
+        },
+        "reflection_amplitude": {
+          "interval_50_empirical_coverage": 0.532,
+          "interval_90_empirical_coverage": 0.895,
+          "median_90_interval_width": 0.017922786017879846,
+          "median_90_width_fraction_of_prior_range": 0.8961393008939923
+        },
+        "noise_sigma": {
+          "interval_50_empirical_coverage": 0.48,
+          "interval_90_empirical_coverage": 0.868,
+          "median_90_interval_width": 0.02143210208968849,
+          "median_90_width_fraction_of_prior_range": 0.7167927120297154
+        }
+      },
+      "model_file": "/kaggle/working/day13-flow-recovery/binary/conditional_realnvp.pt"
+    },
+    "zeeman": {
+      "parameter_draws_unique": 100000,
+      "training_records": 80000,
+      "validation_records": 10000,
+      "test_records": 10000,
+      "best_epoch": 10,
+      "best_validation_nll": 0.497351735830307,
+      "epochs_run": 16,
+      "heldout_interval_coverage": {
+        "field_gauss": {
+          "interval_50_empirical_coverage": 0.481,
+          "interval_90_empirical_coverage": 0.841,
+          "median_90_interval_width": 17340.198822021484,
+          "median_90_width_fraction_of_prior_range": 0.8670099411010742
+        },
+        "radial_velocity_km_s": {
+          "interval_50_empirical_coverage": 0.504,
+          "interval_90_empirical_coverage": 0.891,
+          "median_90_interval_width": 6.126340484619149,
+          "median_90_width_fraction_of_prior_range": 0.0122526809692383
+        },
+        "line_depth": {
+          "interval_50_empirical_coverage": 0.477,
+          "interval_90_empirical_coverage": 0.866,
+          "median_90_interval_width": 0.07496030535548928,
+          "median_90_width_fraction_of_prior_range": 0.09994707380731904
+        },
+        "line_sigma_angstrom": {
+          "interval_50_empirical_coverage": 0.521,
+          "interval_90_empirical_coverage": 0.86,
+          "median_90_interval_width": 0.13759885430336,
+          "median_90_width_fraction_of_prior_range": 0.11007908344268799
+        },
+        "noise_sigma": {
+          "interval_50_empirical_coverage": 0.525,
+          "interval_90_empirical_coverage": 0.862,
+          "median_90_interval_width": 0.0020653397352560325,
+          "median_90_width_fraction_of_prior_range": 0.05228708190521601
+        }
+      },
+      "model_file": "/kaggle/working/day13-flow-recovery/zeeman/conditional_realnvp.pt"
+    }
+  },
+  "outputs": [
+    "day13_flow_coverage_comparison.csv",
+    "day13_flow_summary.json",
+    "day13_flow_report.md",
+    "day13_flow_nll_curves.png"
+  ],
+  "interpretation_limit": "This is synthetic prior-predictive calibration under the simulator. It does not establish real-star posterior validity."
+}

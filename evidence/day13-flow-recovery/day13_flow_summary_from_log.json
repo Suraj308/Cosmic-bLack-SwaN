@@ -1,0 +1,45 @@
+{
+  "run_status": "success",
+  "notebook": "Cosmic Swan Day13 Flow Recovery",
+  "accelerator": "GPU T4 x2 (one Tesla T4 used by PyTorch)",
+  "runtime_seconds": 90.8,
+  "input_simulation_path": "/kaggle/input/notebooks/urajkaushik/cosmic-swan-bayesian/day7-physics-20261015T164004Z-37bf8b/simulations",
+  "unique_parameter_draws_per_family": 100000,
+  "validation_design": "80/10/10 grouped by parameter_id; early stopping on validation NLL; interval coverage measured on untouched test groups",
+  "families": {
+    "binary": {
+      "best_epoch": 3,
+      "best_validation_nll": 12.5697,
+      "test_records": 10000,
+      "test_90pct_coverage": {
+        "period_days": 0.882,
+        "phase": 0.862,
+        "depth_primary": 0.888,
+        "depth_ratio": 0.863,
+        "duration_fraction": 0.886,
+        "ellipsoidal_amplitude": 0.867,
+        "reflection_amplitude": 0.895,
+        "noise_sigma": 0.868
+      }
+    },
+    "zeeman": {
+      "best_epoch": 10,
+      "best_validation_nll": 0.4974,
+      "test_records": 10000,
+      "test_90pct_coverage": {
+        "field_gauss": 0.841,
+        "radial_velocity_km_s": 0.891,
+        "line_depth": 0.866,
+        "line_sigma_angstrom": 0.86,
+        "noise_sigma": 0.862
+      }
+    }
+  },
+  "interpretation": {
+    "all_point_estimates_below_nominal_90pct": true,
+    "parameters_with_wilson95_interval_below_90pct": 8,
+    "parameters_with_wilson95_interval_overlapping_90pct": 5,
+    "coverage_improved_for_every_parameter": true,
+    "scope": "synthetic prior-predictive test only; not real-star posterior validation"
+  }
+}

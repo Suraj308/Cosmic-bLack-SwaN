@@ -1,0 +1,33 @@
+{
+  "injections": 58720,
+  "background_sources_sampled": 3670,
+  "train_unique_sources": 11010,
+  "calibration_unique_sources": 3670,
+  "test_unique_sources": 3670,
+  "evaluation_protocol": "same source-disjoint 60/20/20 split and frozen calibration-source 99th percentile as the Day 14 injection implementation; scoring batched for speed",
+  "frozen_threshold_baseline_quantile": 0.99,
+  "threshold_score": 0.15360632721688075,
+  "injection_families": [
+    "eclipse",
+    "flare",
+    "periodic",
+    "step_artifact"
+  ],
+  "amplitudes_sigma": [
+    1.0,
+    2.0,
+    4.0,
+    8.0
+  ],
+  "grouping": [
+    "sector",
+    "camera",
+    "ccd",
+    "injection_family",
+    "amplitude_sigma"
+  ],
+  "map_file": "/kaggle/working/day14-detector-blindspot/results/day14_detector_blindspot_map.csv",
+  "scoring_batch_size": 2048,
+  "scoring_seconds": 193.8525094985962,
+  "caveat": "Sensitivity maps cover these injected templates and sampled held-out sector/camera/CCD backgrounds; they are not a full instrument blind-spot or pixel-level validation."
+}

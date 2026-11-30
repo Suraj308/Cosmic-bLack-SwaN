@@ -1,0 +1,3 @@
+source_id,sector,camera,ccd,file,status,cadences,aperture_pixels,aperture_flux_fraction,outside_aperture_flux_fraction,quality_zero_cadence_fraction,gaia_neighbors_in_aperture
+11521787,8,2,3,tess2019032160000-s0008-0000000011521787-0136-s_tp.fits,screened,17755,28,0.9728519601966007,0.027148039803399332,0.8665727963953815,0
+11521787,9,2,4,tess2019058134432-s0009-0000000011521787-0139-s_tp.fits,screened,18187,23,0.9714557881136338,0.028544211886366244,0.8798042557871006,0

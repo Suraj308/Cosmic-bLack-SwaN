@@ -1,0 +1,164 @@
+{
+  "created_utc": "2026-11-16T14:28:51.824358+00:00",
+  "input_data_root": "/kaggle/input/notebooks/urajkaushik/cosmic-20000-swan-v2/cbs-data",
+  "feature_rows": 20000,
+  "unique_source_ids": 18350,
+  "detector_locations_in_input": 689,
+  "background_sources_sampled": 3670,
+  "train_unique_sources": 11010,
+  "calibration_unique_sources": 3670,
+  "heldout_unique_sources": 3670,
+  "injection_rows": 58720,
+  "injection_families": [
+    "eclipse",
+    "flare",
+    "periodic",
+    "step_artifact"
+  ],
+  "amplitudes_sigma": [
+    1.0,
+    2.0,
+    4.0,
+    8.0
+  ],
+  "frozen_calibration_quantile": 0.99,
+  "frozen_threshold_score": 0.15360632721688075,
+  "detector_bins": 10560,
+  "overall_recovery": [
+    {
+      "injection_family": "eclipse",
+      "amplitude_sigma": 1.0,
+      "injections": 3670,
+      "recall": 0.0108991826,
+      "recall_wilson95_low": 0.0080144554,
+      "recall_wilson95_high": 0.0148067413
+    },
+    {
+      "injection_family": "eclipse",
+      "amplitude_sigma": 2.0,
+      "injections": 3670,
+      "recall": 0.0128065395,
+      "recall_wilson95_low": 0.0096446053,
+      "recall_wilson95_high": 0.0169873166
+    },
+    {
+      "injection_family": "eclipse",
+      "amplitude_sigma": 4.0,
+      "injections": 3670,
+      "recall": 0.027520436,
+      "recall_wilson95_low": 0.0227014518,
+      "recall_wilson95_high": 0.0333274926
+    },
+    {
+      "injection_family": "eclipse",
+      "amplitude_sigma": 8.0,
+      "injections": 3670,
+      "recall": 0.5324250681,
+      "recall_wilson95_low": 0.5162571024,
+      "recall_wilson95_high": 0.5485252249
+    },
+    {
+      "injection_family": "flare",
+      "amplitude_sigma": 1.0,
+      "injections": 3670,
+      "recall": 0.0111716621,
+      "recall_wilson95_low": 0.0082459167,
+      "recall_wilson95_high": 0.0151196693
+    },
+    {
+      "injection_family": "flare",
+      "amplitude_sigma": 2.0,
+      "injections": 3670,
+      "recall": 0.0133514986,
+      "recall_wilson95_low": 0.0101142604,
+      "recall_wilson95_high": 0.0176064401
+    },
+    {
+      "injection_family": "flare",
+      "amplitude_sigma": 4.0,
+      "injections": 3670,
+      "recall": 0.0474114441,
+      "recall_wilson95_low": 0.0409964221,
+      "recall_wilson95_high": 0.0547729416
+    },
+    {
+      "injection_family": "flare",
+      "amplitude_sigma": 8.0,
+      "injections": 3670,
+      "recall": 0.8585831063,
+      "recall_wilson95_low": 0.8469343709,
+      "recall_wilson95_high": 0.869481955
+    },
+    {
+      "injection_family": "periodic",
+      "amplitude_sigma": 1.0,
+      "injections": 3670,
+      "recall": 0.014986376,
+      "recall_wilson95_low": 0.011532145,
+      "recall_wilson95_high": 0.0194548914
+    },
+    {
+      "injection_family": "periodic",
+      "amplitude_sigma": 2.0,
+      "injections": 3670,
+      "recall": 0.1217983651,
+      "recall_wilson95_low": 0.1116108134,
+      "recall_wilson95_high": 0.1327768307
+    },
+    {
+      "injection_family": "periodic",
+      "amplitude_sigma": 4.0,
+      "injections": 3670,
+      "recall": 1.0,
+      "recall_wilson95_low": 0.9989543755,
+      "recall_wilson95_high": 1.0
+    },
+    {
+      "injection_family": "periodic",
+      "amplitude_sigma": 8.0,
+      "injections": 3670,
+      "recall": 1.0,
+      "recall_wilson95_low": 0.9989543755,
+      "recall_wilson95_high": 1.0
+    },
+    {
+      "injection_family": "step_artifact",
+      "amplitude_sigma": 1.0,
+      "injections": 3670,
+      "recall": 0.0144414169,
+      "recall_wilson95_low": 0.0110581134,
+      "recall_wilson95_high": 0.0188401444
+    },
+    {
+      "injection_family": "step_artifact",
+      "amplitude_sigma": 2.0,
+      "injections": 3670,
+      "recall": 0.0564032698,
+      "recall_wilson95_low": 0.0493927953,
+      "recall_wilson95_high": 0.0643414155
+    },
+    {
+      "injection_family": "step_artifact",
+      "amplitude_sigma": 4.0,
+      "injections": 3670,
+      "recall": 0.9689373297,
+      "recall_wilson95_low": 0.9628157093,
+      "recall_wilson95_high": 0.9740782853
+    },
+    {
+      "injection_family": "step_artifact",
+      "amplitude_sigma": 8.0,
+      "injections": 3670,
+      "recall": 1.0,
+      "recall_wilson95_low": 0.9989543755,
+      "recall_wilson95_high": 1.0
+    }
+  ],
+  "scope": "Synthetic feature-sequence injections on source-disjoint held-out TESS backgrounds. Only detector locations present in this checkpoint are covered; this is not full pixel-level instrument simulation or an astrophysical discovery validation.",
+  "outputs": [
+    "/kaggle/working/day14-detector-blindspot/results/day14_detector_blindspot_map.csv",
+    "/kaggle/working/day14-detector-blindspot/results/day14_detector_blindspot_overall.csv",
+    "/kaggle/working/day14-detector-blindspot/results/day14_detector_blindspot_overall.png",
+    "/kaggle/working/day14-detector-blindspot/results/day14_detector_blindspot_low_recovery_bins.png"
+  ]
+}

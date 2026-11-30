@@ -1,0 +1,95 @@
+Successfully ran in 159.8s
+Accelerator
+GPU T4 x2
+
+Environment
+Latest Container Image
+
+Output
+26.01 MB
+
+Time
+#
+Log Message
+12.5s	1	0.00s - Debugger warning: It seems that frozen modules are being used, which may
+12.5s	2	0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+12.5s	3	0.00s - to python to disable frozen modules.
+12.5s	4	0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+13.2s	5	0.00s - Debugger warning: It seems that frozen modules are being used, which may
+13.2s	6	0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+13.2s	7	0.00s - to python to disable frozen modules.
+13.2s	8	0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+29.8s	9	[PASS] binary: /kaggle/input/notebooks/urajkaushik/cosmic-swan-bayesian/day7-physics-20261015T164004Z-37bf8b/simulations/binary | unique prior draws=100,000
+29.8s	10	[PASS] zeeman: /kaggle/input/notebooks/urajkaushik/cosmic-swan-bayesian/day7-physics-20261015T164004Z-37bf8b/simulations/zeeman | unique prior draws=100,000
+29.8s	11	[PASS] Conditional RealNVP defined; model families: binary, zeeman
+30.3s	12	[INFO] PyTorch device: cuda:0 | CUDA devices: 2
+32.8s	13	
+32.8s	14	=== BINARY ===
+32.8s	15	[PASS] 100,000 saved parameter draws; group split train/valid/calibration/test=70,000/10,000/10,000/10,000
+46.1s	16	Epoch 01: train NLL=9.6594; validation NLL=8.6114; best=1
+67.8s	17	Epoch 10: train NLL=2.5581; validation NLL=13.8110; best=4
+72.5s	18	[INFO] Early stopping at epoch 12; selected epoch 4
+72.5s	19	[PASS] binary restored best validation model at epoch 4
+73.8s	20	  posterior intervals: 1,600/10,000
+75.0s	21	  posterior intervals: 3,200/10,000
+76.2s	22	  posterior intervals: 4,800/10,000
+77.4s	23	  posterior intervals: 6,400/10,000
+78.6s	24	  posterior intervals: 8,000/10,000
+79.8s	25	  posterior intervals: 9,600/10,000
+81.3s	26	  posterior intervals: 1,600/10,000
+82.5s	27	  posterior intervals: 3,200/10,000
+83.7s	28	  posterior intervals: 4,800/10,000
+84.9s	29	  posterior intervals: 6,400/10,000
+86.1s	30	  posterior intervals: 8,000/10,000
+87.3s	31	  posterior intervals: 9,600/10,000
+90.4s	32	
+90.4s	33	=== ZEEMAN ===
+90.4s	34	[PASS] 100,000 saved parameter draws; group split train/valid/calibration/test=70,000/10,000/10,000/10,000
+94.7s	35	Epoch 01: train NLL=2.9349; validation NLL=1.0035; best=1
+116.5s	36	Epoch 10: train NLL=-5.0112; validation NLL=-2.4906; best=9
+133.5s	37	[INFO] Early stopping at epoch 17; selected epoch 9
+133.5s	38	[PASS] zeeman restored best validation model at epoch 9
+134.7s	39	  posterior intervals: 1,600/10,000
+135.8s	40	  posterior intervals: 3,200/10,000
+137.0s	41	  posterior intervals: 4,800/10,000
+138.1s	42	  posterior intervals: 6,400/10,000
+139.2s	43	  posterior intervals: 8,000/10,000
+140.4s	44	  posterior intervals: 9,600/10,000
+141.8s	45	  posterior intervals: 1,600/10,000
+143.0s	46	  posterior intervals: 3,200/10,000
+144.1s	47	  posterior intervals: 4,800/10,000
+145.2s	48	  posterior intervals: 6,400/10,000
+146.4s	49	  posterior intervals: 8,000/10,000
+147.5s	50	  posterior intervals: 9,600/10,000
+148.6s	51	
+148.6s	52	Saved Day 16 artifacts under: /kaggle/working/day16-flow-calibration
+148.6s	53	family             parameter  raw_test_coverage  conformal_test_coverage  raw_median_interval_width  conformal_median_interval_width
+148.6s	54	binary           period_days             0.8527                   0.8977                   2.715060                         2.774128
+148.6s	55	binary                 phase             0.8276                   0.9061                   0.662281                         0.737213
+148.6s	56	binary         depth_primary             0.8276                   0.8988                   0.083684                         0.098923
+148.6s	57	binary           depth_ratio             0.8702                   0.8995                   0.866549                         0.893518
+148.6s	58	binary     duration_fraction             0.8647                   0.9024                   0.041912                         0.044044
+148.6s	59	binary ellipsoidal_amplitude             0.8680                   0.8960                   0.017828                         0.018384
+148.6s	60	binary  reflection_amplitude             0.8550                   0.8975                   0.017419                         0.018224
+148.6s	61	binary           noise_sigma             0.8573                   0.8982                   0.019258                         0.019346
+148.6s	62	zeeman           field_gauss             0.8461                   0.8988               17596.320312                     18695.056641
+148.6s	63	zeeman  radial_velocity_km_s             0.8647                   0.8966                   5.102337                         5.630504
+148.6s	64	zeeman            line_depth             0.8214                   0.8986                   0.061310                         0.076626
+148.6s	65	zeeman   line_sigma_angstrom             0.8305                   0.8933                   0.100012                         0.120834
+148.6s	66	zeeman           noise_sigma             0.8307                   0.9049                   0.001605                         0.001886
+148.6s	67	[
+148.6s	68	  "Conformal corrections are fit only on parameter groups excluded from model fitting and early stopping; final coverage is measured on a separate untouched test split.",
+148.6s	69	  "Marginal coverage applies to exchangeable synthetic simulator cases under the tested prior and split; it does not establish conditional coverage at every signal strength or real-star calibration.",
+148.6s	70	  "Compare conformal interval coverage with its width increase; wider intervals trade precision for coverage.",
+148.6s	71	  "This notebook uses the saved Day 7 simulators and does not regenerate simulations or run NUTS."
+148.6s	72	]
+154.4s	73	/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+154.4s	74	  cells[i][c] = re.sub('\\\\\|', '|', cell)
+154.7s	75	/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+154.7s	76	  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+155.5s	77	[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+155.6s	78	[NbConvertApp] Writing 130887 bytes to __notebook__.ipynb
+158.3s	79	[NbConvertApp] Converting notebook __notebook__.ipynb to html
+159.0s	80	[NbConvertApp] Support files will be in __results___files/
+159.0s	81	[NbConvertApp] Making directory __results___files
+159.0s	82	[NbConvertApp] Writing 380425 bytes to __results__.html

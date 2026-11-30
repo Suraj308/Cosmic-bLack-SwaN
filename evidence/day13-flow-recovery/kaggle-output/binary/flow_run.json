@@ -1,0 +1,118 @@
+{
+  "created_utc": "2026-11-15T18:20:42.786157+00:00",
+  "model": "conditional RealNVP",
+  "family": "binary",
+  "source_group_split": "80% train, 10% validation, 10% untouched test by unique parameter_id so noise realizations of the same draw stay together",
+  "parameter_draws_unique": 100000,
+  "noise_realizations_per_draw": 1,
+  "training_records": 80000,
+  "validation_records": 10000,
+  "test_records": 10000,
+  "best_epoch": 3,
+  "best_validation_nll": 12.569670677185059,
+  "epochs_requested": 60,
+  "epochs_run": 9,
+  "early_stopping_patience": 6,
+  "eval_parameter_draws": 1000,
+  "posterior_samples_per_eval_draw": 512,
+  "heldout_interval_coverage": {
+    "period_days": {
+      "interval_50_empirical_coverage": 0.483,
+      "interval_90_empirical_coverage": 0.882,
+      "median_90_interval_width": 3.0671404101590602,
+      "median_90_width_fraction_of_prior_range": 0.2377628224929504
+    },
+    "phase": {
+      "interval_50_empirical_coverage": 0.436,
+      "interval_90_empirical_coverage": 0.862,
+      "median_90_interval_width": 0.7399287106469272,
+      "median_90_width_fraction_of_prior_range": 0.7399287106469272
+    },
+    "depth_primary": {
+      "interval_50_empirical_coverage": 0.525,
+      "interval_90_empirical_coverage": 0.888,
+      "median_90_interval_width": 0.11077086552977561,
+      "median_90_width_fraction_of_prior_range": 0.24725639627182056
+    },
+    "depth_ratio": {
+      "interval_50_empirical_coverage": 0.5,
+      "interval_90_empirical_coverage": 0.863,
+      "median_90_interval_width": 0.8277217410504818,
+      "median_90_width_fraction_of_prior_range": 0.8277217410504818
+    },
+    "duration_fraction": {
+      "interval_50_empirical_coverage": 0.519,
+      "interval_90_empirical_coverage": 0.886,
+      "median_90_interval_width": 0.046770448749884966,
+      "median_90_width_fraction_of_prior_range": 0.4066995543468258
+    },
+    "ellipsoidal_amplitude": {
+      "interval_50_empirical_coverage": 0.506,
+      "interval_90_empirical_coverage": 0.867,
+      "median_90_interval_width": 0.017367140980786643,
+      "median_90_width_fraction_of_prior_range": 0.8683570490393321
+    },
+    "reflection_amplitude": {
+      "interval_50_empirical_coverage": 0.532,
+      "interval_90_empirical_coverage": 0.895,
+      "median_90_interval_width": 0.017922786017879846,
+      "median_90_width_fraction_of_prior_range": 0.8961393008939923
+    },
+    "noise_sigma": {
+      "interval_50_empirical_coverage": 0.48,
+      "interval_90_empirical_coverage": 0.868,
+      "median_90_interval_width": 0.02143210208968849,
+      "median_90_width_fraction_of_prior_range": 0.7167927120297154
+    }
+  },
+  "input_representation": "relative-flux simulation sampled uniformly over a 27-day baseline; the default 1297 points approximate 30-minute cadence",
+  "interpretation": "synthetic prior-predictive approximation only; the simulator input is not the real-TESS feature sequence",
+  "model_file": "/kaggle/working/day13-flow-recovery/binary/conditional_realnvp.pt",
+  "training_history": [
+    {
+      "epoch": 1,
+      "train_nll": 14.80974093569985,
+      "validation_nll": 13.728821754455566
+    },
+    {
+      "epoch": 2,
+      "train_nll": 12.85149680511861,
+      "validation_nll": 13.077733993530273
+    },
+    {
+      "epoch": 3,
+      "train_nll": 11.735966259920144,
+      "validation_nll": 12.569670677185059
+    },
+    {
+      "epoch": 4,
+      "train_nll": 10.92783041845394,
+      "validation_nll": 12.914796829223633
+    },
+    {
+      "epoch": 5,
+      "train_nll": 10.299986935869049,
+      "validation_nll": 12.957481384277344
+    },
+    {
+      "epoch": 6,
+      "train_nll": 9.720994635473323,
+      "validation_nll": 13.309208869934082
+    },
+    {
+      "epoch": 7,
+      "train_nll": 9.082520678073545,
+      "validation_nll": 13.824326515197754
+    },
+    {
+      "epoch": 8,
+      "train_nll": 8.594573358946208,
+      "validation_nll": 15.140486717224121
+    },
+    {
+      "epoch": 9,
+      "train_nll": 8.016556347472758,
+      "validation_nll": 16.185739517211914
+    }
+  ]
+}

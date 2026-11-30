@@ -1,0 +1,344 @@
+Successfully ran in 75.6s
+Accelerator
+None
+
+Environment
+Latest Container Image
+
+Output
+125.08 MB
+
+Time
+#
+Log Message
+9.7s	1	0.00s - Debugger warning: It seems that frozen modules are being used, which may
+9.7s	2	0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+9.7s	3	0.00s - to python to disable frozen modules.
+9.7s	4	0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+10.6s	5	0.00s - Debugger warning: It seems that frozen modules are being used, which may
+10.6s	6	0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+10.6s	7	0.00s - to python to disable frozen modules.
+10.6s	8	0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+13.4s	9	[INFO] Installing Astropy and Astroquery...
+23.5s	10	[PASS] Feature input: /kaggle/input/notebooks/urajkaushik/cosmic-20000-swan-v2/cbs-data/features.csv; observations=2; sectors=[8, 9]
+23.5s	11	[INFO] TIC 11521787 ICRS position: RA=146.43339499, Dec=-25.79752968
+39.3s	12	WARNING: Because of their large size, Astroquery should not be used to download TESS FFI products.
+39.3s	13	If you are looking for TESS image data for a specific target, please use TESScut at https://mast.stsci.edu/tesscut/.
+39.3s	14	If you need a TESS image for an entire field, please see our dedicated page for downloading larger quantities of TESS data at 
+39.3s	15	https://archive.stsci.edu/tess/. Data products will not be fetched for the following observations IDs: 
+39.3s	16	tess-s0008-2-3
+39.3s	17	tess-s0009-2-4
+39.3s	18	tess-s0035-2-3
+39.3s	19	tess-s0062-2-3
+39.3s	20	tess-s0089-2-3
+39.3s	21	tess-s0099-2-3
+39.3s	22	tess-s0110-4-1 [astroquery.mast.observations]
+39.3s	23	
+39.3s	24	WARNING: Because of their large size, Astroquery should not be used to download TESS FFI products.
+39.3s	25	If you are looking for TESS image data for a specific target, please use TESScut at https://mast.stsci.edu/tesscut/.
+39.3s	26	If you need a TESS image for an entire field, please see our dedicated page for downloading larger quantities of TESS data at 
+39.3s	27	https://archive.stsci.edu/tess/. Data products will not be fetched for the following observations IDs: 
+39.3s	28	tess-s0008-2-3
+39.3s	29	tess-s0009-2-4
+39.3s	30	tess-s0035-2-3
+39.3s	31	tess-s0062-2-3
+39.3s	32	tess-s0089-2-3
+39.3s	33	tess-s0099-2-3
+39.3s	34	tess-s0110-4-1 [astroquery.mast.observations]
+56.3s	35	[INFO] Downloading 2 target-pixel products from MAST...
+63.0s	36	[PASS] TESS target-pixel products downloaded: 2
+63.0s	37	[INFO] Querying Gaia DR3 neighbors around the target...
+63.5s	38	"ltr" dir="ltr" lang="en-GB">
+63.5s	39	
+63.5s	40	Archive down for maintenance
+63.5s	41	"X-UA-Compatible" content="IE=edge" />
+63.5s	42	
+63.5s	43	"UTF-8" />
+63.5s	44	
+63.5s	45	Archive down for maintenance
+63.5s	46	"initial-scale=1.0, width=device-width" name="viewport" />
+63.5s	47	
+63.5s	48	"Cache-Control" content="no-cache, no-store, must-revalidate">
+63.5s	49	
+63.5s	50	"Pragma" content="no-cache">
+63.5s	51	
+63.5s	52	"Expires" content="0">
+63.5s	53	
+63.5s	54	"refresh" content="60" /> -->
+63.5s	55	
+63.5s	56	"icon"
+63.5s	57	
+63.5s	58	"https://www.cosmos.esa.int/o/CosmosTheme-theme/images/favicon.ico" />
+63.5s	59	
+63.5s	60	Archive down for maintenance
+63.5s	61	"apple-touch-icon-precomposed"
+63.5s	62	
+63.5s	63	"https://www.cosmos.esa.int/o/CosmosTheme-theme/images/apple-touch-icon-precomposed.png" />
+63.5s	64	
+63.5s	65	Archive down for maintenance
+63.5s	66	Archive down for maintenance
+63.5s	67	"apple-touch-icon-precomposed" sizes="72x72"
+63.5s	68	
+63.5s	69	"https://www.cosmos.esa.int/o/CosmosTheme-theme/images/apple-touch-icon-72x72-precomposed.png" />
+63.5s	70	
+63.5s	71	Archive down for maintenance
+63.5s	72	"apple-touch-icon-precomposed" sizes="76x76"
+63.5s	73	
+63.5s	74	"https://www.cosmos.esa.int/o/CosmosTheme-theme/images/apple-touch-icon-76x76-precomposed.png" />
+63.5s	75	
+63.5s	76	Archive down for maintenance
+63.5s	77	"apple-touch-icon-precomposed" sizes="114x114"
+63.5s	78	
+63.5s	79	"https://www.cosmos.esa.int/o/CosmosTheme-theme/images/apple-touch-icon-114x114-precomposed.png" />
+63.5s	80	
+63.5s	81	Archive down for maintenance
+63.5s	82	"apple-touch-icon-precomposed" sizes="120x120"
+63.5s	83	
+63.5s	84	"https://www.cosmos.esa.int/o/CosmosTheme-theme/images/apple-touch-icon-120x120-precomposed.png" />
+63.5s	85	
+63.5s	86	Archive down for maintenance
+63.5s	87	"apple-touch-icon-precomposed" sizes="144x144"
+63.5s	88	
+63.5s	89	"https://www.cosmos.esa.int/o/CosmosTheme-theme/images/apple-touch-icon-144x144-precomposed.png" />
+63.5s	90	
+63.5s	91	Archive down for maintenance
+63.5s	92	"apple-touch-icon-precomposed" sizes="152x152"
+63.5s	93	
+63.5s	94	"https://www.cosmos.esa.int/o/CosmosTheme-theme/images/apple-touch-icon-152x152-precomposed.png" />
+63.5s	95	
+63.5s	96	Archive down for maintenance
+63.5s	97	"apple-touch-icon-precomposed" sizes="180x180"
+63.5s	98	
+63.5s	99	"https://www.cosmos.esa.int/o/CosmosTheme-theme/images/apple-touch-icon-180x180-precomposed.png" />
+63.5s	100	
+63.5s	101	Archive down for maintenance
+63.5s	102	"icon" sizes="180x180"
+63.5s	103	
+63.5s	104	"https://www.cosmos.esa.int/o/CosmosTheme-theme/images/apple-touch-icon-180x180-precomposed.png" />
+63.5s	105	
+63.5s	106	"text/css" rel="stylesheet" href="/gaia/html_page_resources/css/esdc.css">
+63.5s	107	
+63.5s	108	"text/css" rel="stylesheet" href="/gaia/html_page_resources/css/gacs.css">
+63.5s	109	
+63.5s	110	"text/css" rel="stylesheet" href="/gaia/html_page_resources/css/style.css">
+63.5s	111	
+63.5s	112	Archive down for maintenance
+63.5s	113	Archive down for maintenance
+63.5s	114	Archive down for maintenance
+63.5s	115	r;i[r]=i[r]||function(){
+63.5s	116	
+63.5s	117	i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+63.5s	118	
+63.5s	119	s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+63.5s	120	
+63.5s	121	Archive down for maintenance
+63.5s	122	Archive down for maintenance
+63.5s	123	Archive down for maintenance
+63.5s	124	Archive down for maintenance
+63.5s	125	Archive down for maintenance
+63.5s	126	Archive down for maintenance
+63.5s	127	Archive down for maintenance
+63.5s	128	"position: absolute; z-index: -32767; top: -20cm; width: 10cm; height: 10cm; visibility: hidden;"aria-hidden="true"></div>
+63.5s	129	
+63.5s	130	"position: absolute; left: 0px; top: 0px; right: 0px; bottom: 0px; display: block;">
+63.5s	131	
+63.5s	132	"position: absolute; left: 0px; top: 0px; right: 0px; bottom: 0px;">
+63.5s	133	
+63.5s	134	"position: absolute; z-index: -32767; top: -20ex; width: 10em; height: 10ex; visibility: hidden;"aria-hidden="true">
+63.5s	135	
+63.5s	136	Archive down for maintenance
+63.5s	137	"position: absolute; overflow: hidden; left: 0px; top: 0px; right: 0px; height: 120px;">
+63.5s	138	
+63.5s	139	"position: absolute; left: 0px; top: 0px; right: 0px; bottom: 0px;">
+63.5s	140	
+63.5s	141	"height: 14px; width: 100%; border-spacing: 0; border-collapse: collapse;" >
+63.5s	142	
+63.5s	143	Archive down for maintenance
+63.5s	144	Archive down for maintenance
+63.5s	145	"left" style="vertical-align: top; padding: 0px">
+63.5s	146	
+63.5s	147	"esdc_tb">
+63.5s	148	
+63.5s	149	Archive down for maintenance
+63.5s	150	"esdc_top_sep"><img class="gwt-Image"
+63.5s	151	
+63.5s	152	"1" height="20" src="/gaia/html_page_resources/images/top_sep.gif"
+63.5s	153	
+63.5s	154	"height: 14px; width: 2px;"></img></li>
+63.5s	155	
+63.5s	156	"esdc_external">
+63.5s	157	
+63.5s	158	"esdch4">
+63.5s	159	
+63.5s	160	"_blank" href="http://www.esa.int"> <span>
+63.5s	161	
+63.5s	162	Archive down for maintenance
+63.5s	163	Archive down for maintenance
+63.5s	164	Archive down for maintenance
+63.5s	165	Archive down for maintenance
+63.5s	166	"esdc_external">
+63.5s	167	
+63.5s	168	"esdch4">
+63.5s	169	
+63.5s	170	"http://www.esa.int/About_Us/ESAC" target="_blank">About
+63.5s	171	
+63.5s	172	Archive down for maintenance
+63.5s	173	Archive down for maintenance
+63.5s	174	Archive down for maintenance
+63.5s	175	Archive down for maintenance
+63.5s	176	Archive down for maintenance
+63.5s	177	Archive down for maintenance
+63.5s	178	"left" style="vertical-align: top; padding: 0px;"></td>
+63.5s	179	
+63.5s	180	Archive down for maintenance
+63.5s	181	Archive down for maintenance
+63.5s	182	Archive down for maintenance
+63.5s	183	"esdc_top-title" style="height: 100px">
+63.5s	184	
+63.5s	185	"title" style="position: absolute; z-index: 2;">gaia archive (OPER)</div>
+63.5s	186	
+63.5s	187	"http://www.esa.int">
+63.5s	188	
+63.5s	189	"height: 100px; width: 851px; overflow: hidden; background: url('/gaia/html_page_resources/images/header-cosmos-gaia.png') no-repeat scroll 0px 0px transparent; position: absolute; top: 20px; right: 0px; z-index: 1;" />
+63.5s	190	
+63.5s	191	Archive down for maintenance
+63.5s	192	Archive down for maintenance
+63.5s	193	Archive down for maintenance
+63.5s	194	Archive down for maintenance
+63.5s	195	Archive down for maintenance
+63.5s	196	"esdc_tb"
+63.5s	197	
+63.5s	198	"position: absolute; overflow: hidden; left: 0px; right: 0px; bottom: 0px; height: 20px;">
+63.5s	199	
+63.5s	200	"float: right; margin: 0 0px 0 0;">
+63.5s	201	
+63.5s	202	Archive down for maintenance
+63.5s	203	"esdch4">Copyright 2000 - 2020 © European Space
+63.5s	204	
+63.5s	205	Archive down for maintenance
+63.5s	206	Archive down for maintenance
+63.5s	207	Archive down for maintenance
+63.5s	208	Archive down for maintenance
+63.5s	209	"position: absolute; overflow: visible; top: 120px; bottom: 30px; left: 0px; right: 0px;">
+63.5s	210	
+63.5s	211	Archive down for maintenance
+63.5s	212	Archive down for maintenance
+63.5s	213	Archive down for maintenance
+63.5s	214	Archive down for maintenance
+63.5s	215	Archive down for maintenance
+63.5s	216	"content.html" width="100%" height="100%" seamless style="border: none"></iframe-->
+63.5s	217	
+63.5s	218	"display: inline-block; position: fixed; top: 0; bottom: 0; left: 0; right: 0; width: 1024px; height: 600px; margin: auto; overflow: auto"-->
+63.5s	219	
+63.5s	220	Archive down for maintenance
+63.5s	221	"top: 0; bottom: 0; left: 0; right: 0; width: 100%; height: 100%; margin:auto; overflow auto">-->
+63.5s	222	
+63.5s	223	Archive down for maintenance
+63.5s	224	"top: 0; bottom: 0; left: 0; right: 0; width: 100%; height: 100%; margin: auto; overflow: auto">
+63.5s	225	
+63.5s	226	"portlet-column portlet-column-only span12" id="column-1" style="margin: 20px 100px 20px 100px">
+63.5s	227	
+63.5s	228	"portlet-dropzone portlet-column-content portlet-column-content-only" id="layout-column_column-1">
+63.5s	229	
+63.5s	230	"portlet-boundary portlet-boundary_56_ portlet-static portlet-static-end portlet-borderless portlet-journal-content " id="p_p_id_56_INSTANCE_zChxaDZZCLJR_">
+63.5s	231	
+63.5s	232	"p_56_INSTANCE_zChxaDZZCLJR"></span>
+63.5s	233	
+63.5s	234	"portlet-borderless-container">
+63.5s	235	
+63.5s	236	"portlet-body">
+63.5s	237	
+63.5s	238	"journal-content-article">
+63.5s	239	
+63.5s	240	"DR2background">
+63.5s	241	
+63.5s	242	"padding:3%">
+63.5s	243	
+63.5s	244	"https://www.cosmos.esa.int/web/gaia" target="_self">
+63.5s	245	
+63.5s	246	"" src="https://www.cosmos.esa.int/documents/29201/29227/gaia_RGB_transparent_gif.gif/3bf5526a-3e81-4ce4-a648-0ac1f5bbd8ef?t=1378282536449" style="width: 100px; height: 59px; float: left;">
+63.5s	247	
+63.5s	248	Archive down for maintenance
+63.5s	249	"http://gea.esac.esa.int/archive/" target="_blank">
+63.5s	250	
+63.5s	251	"" src="https://www.cosmos.esa.int/documents/29201/29222/Gaia+Archive+logo.png/167275a5-9577-4d20-b0e0-a97625a73e0b?t=1469109633000" style="float: right;" width="60" height="59">
+63.5s	252	
+63.5s	253	Archive down for maintenance
+63.5s	254	Archive down for maintenance
+63.5s	255	Archive down for maintenance
+63.5s	256	"DataReleaseCountDown" style="text-align: center;color:#FFFFFF;">&nbsp;&nbsp;</h2> <p>&nbsp;</p>
+63.5s	257	
+63.5s	258	"text-align: center;">
+63.5s	259	
+63.5s	260	"color: rgb(137 8 8);font-size:30px;">Maintenance ongoing!</span>
+63.5s	261	
+63.5s	262	Archive down for maintenance
+63.5s	263	"color: rgb(114,4,4);font-size:18px;">Our system is down for maintenance activities. Meanwhile, the Gaia data is accessible via our bulk-download repository (<a href="http://cdn.gea.esac.esa.int/Gaia/" target="_blank">http://cdn.gea.esac.esa.int/Gaia/</a>) - see our tutorial (<a href="https://www.cosmos.esa.int/web/gaia-users/archive/extract-data#bulk_download" target="_blank">https://www.cosmos.esa.int/web/gaia-users/archive/extract-data#bulk_download</a>) for more information - and via our partner and affiliated data centres (<a href="https://www.cosmos.esa.int/web/gaia/data-access#PartnerDataCentres" target="_blank">https://www.cosmos.esa.int/web/gaia/data-access#PartnerDataCentres</a>).</span><br/><br/><br/><br/>
+63.5s	264	
+63.5s	265	"color: rgb(114,4,4);font-size:16px;">
+63.5s	266	
+63.5s	267	"https://www.cosmos.esa.int/web/gaia-users/archive">Gaia's tutorials and help information</a>,
+63.5s	268	
+63.5s	269	"https://www.cosmos.esa.int/web/gaia"> Gaia's resources for the scientific community</a>
+63.5s	270	
+63.5s	271	"https://www.cosmos.esa.int/web/gaia/data-access#PartnerDataCentres">Gaia data from partner data centres</a>
+63.5s	272	
+63.5s	273	Archive down for maintenance
+63.5s	274	Archive down for maintenance
+63.5s	275	Archive down for maintenance
+63.5s	276	Archive down for maintenance
+63.5s	277	Archive down for maintenance
+63.5s	278	Archive down for maintenance
+63.5s	279	Archive down for maintenance
+63.5s	280	Archive down for maintenance
+63.5s	281	Archive down for maintenance
+63.5s	282	Archive down for maintenance
+63.5s	283	Archive down for maintenance
+63.5s	284	Archive down for maintenance
+63.5s	285	Archive down for maintenance
+63.5s	286	Archive down for maintenance
+63.5s	287	Archive down for maintenance
+63.5s	288	Archive down for maintenance
+63.5s	289	[WARN] Gaia TAP query failed: HTTPError: OK
+64.1s	290	[WARN] VizieR fallback failed (https://vizier.cfa.harvard.edu/viz-bin/asu-tsv): RuntimeError: No Gaia TSV header or VOTable XML found; content-type='text/tab-separated-values'; preview='Content-Type: application/x-votable+xml\nContent-Disposition: attachment; filename=vizier_votable.vot\nDocumentRef: VOTx2910198\n#\n#   VizieR Astronomical Server vizier.cfa.harvard.edu\n#    Date: 2026-11-18T14:22:55 [V7.6.1]\n#   Explanations and Statistics of UCD'
+64.1s	291	[WARN] VizieR fallback failed (https://vizier.cds.unistra.fr/viz-bin/asu-tsv): HTTPError: 404 Client Error: Not Found for url: https://vizier.cds.unistra.fr/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c.ra=146.43339499&-c.dec=-25.79752968&-c.rs=60.0&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag&-out.max=1000&-out.meta=hu
+64.5s	292	[WARN] VizieR fallback failed (https://vizier.nao.ac.jp/viz-bin/asu-tsv): ConnectionError: HTTPSConnectionPool(host='vizier.nao.ac.jp', port=443): Max retries exceeded with url: /viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c.ra=146.43339499&-c.dec=-25.79752968&-c.rs=60.0&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag&-out.max=1000&-out.meta=hu (Caused by NewConnectionError("HTTPSConnection(host='vizier.nao.ac.jp', port=443): Failed to establish a new connection: [Errno 113] No route to host"))
+64.5s	293	[WARN] Gaia: query_failed; rows=None
+64.5s	294	[PASS] Audited product 1/2: tess2019032160000-s0008-0000000011521787-0136-s_tp.fits
+64.8s	295	[PASS] Audited product 2/2: tess2019058134432-s0009-0000000011521787-0139-s_tp.fits
+65.1s	296	
+65.1s	297	Final status: completed_with_catalog_warning
+65.1s	298	{
+65.1s	299	  "created_utc": "2026-11-18T14:22:57.075227+00:00",
+65.1s	300	  "source_id": "11521787",
+65.1s	301	  "run_status": "completed_with_catalog_warning",
+65.1s	302	  "features_input": "/kaggle/input/notebooks/urajkaushik/cosmic-20000-swan-v2/cbs-data/features.csv",
+65.1s	303	  "mast_status": "query_succeeded",
+65.1s	304	  "gaia_status": "query_failed",
+65.1s	305	  "pixel_products_downloaded": 2,
+65.1s	306	  "pixel_products_audited": 2,
+65.1s	307	  "gaia_rows_returned": null,
+65.1s	308	  "outputs": [
+65.1s	309	    "/kaggle/working/day18-target-pixel-audit-gaia-retry/day18_target_pixel_audit.json",
+65.1s	310	    "/kaggle/working/day18-target-pixel-audit-gaia-retry/day18_target_pixel_summary.csv",
+65.1s	311	    "/kaggle/working/day18-target-pixel-audit-gaia-retry/day18_gaia_neighbors.csv",
+65.1s	312	    "/kaggle/working/day18-target-pixel-audit-gaia-retry/day18_target_pixel_summary.json",
+65.1s	313	    "/kaggle/working/day18-target-pixel-audit-gaia-retry/day18_target_pixel_cutouts.png"
+65.1s	314	  ],
+65.1s	315	  "interpretation_limits": [
+65.1s	316	    "The optimal aperture uses TESS APERTURE bit value 2; flux fractions are screening proxies, not calibrated contamination probabilities.",
+65.1s	317	    "Gaia completeness, WCS, PRF wings, and the TIC-to-Gaia association require human review.",
+65.1s	318	    "A failed MAST or VizieR request is not evidence that there are no contaminants.",
+65.1s	319	    "This one-target audit is not a complete pixel-level detector blind-spot survey."
+65.1s	320	  ]
+65.1s	321	}
+65.2s	322	
+65.2s	323	Saved outputs under: /kaggle/working/day18-target-pixel-audit-gaia-retry
+69.0s	324	/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+69.0s	325	  cells[i][c] = re.sub('\\\\\|', '|', cell)
+69.2s	326	/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+69.2s	327	  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+70.2s	328	[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+70.3s	329	[NbConvertApp] Writing 47296 bytes to __notebook__.ipynb
+73.8s	330	[NbConvertApp] Converting notebook __notebook__.ipynb to html
+74.6s	331	[NbConvertApp] Writing 406440 bytes to __results__.htm

@@ -1,0 +1,61 @@
+Successfully ran in 90.8s
+Accelerator
+GPU T4 x2
+
+Environment
+Latest Container Image
+
+Output
+26.03 MB
+
+Time
+#
+Log Message
+7.9s	1	0.00s - Debugger warning: It seems that frozen modules are being used, which may
+7.9s	2	0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+7.9s	3	0.00s - to python to disable frozen modules.
+7.9s	4	0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+8.5s	5	0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.5s	6	0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.5s	7	0.00s - to python to disable frozen modules.
+8.5s	8	0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+11.7s	9	[PASS] binary simulations: 100,000 unique parameter draws at /kaggle/input/notebooks/urajkaushik/cosmic-swan-bayesian/day7-physics-20261015T164004Z-37bf8b/simulations/binary
+11.7s	10	[PASS] zeeman simulations: 100,000 unique parameter draws at /kaggle/input/notebooks/urajkaushik/cosmic-swan-bayesian/day7-physics-20261015T164004Z-37bf8b/simulations/zeeman
+11.7s	11	Updated flow module: /kaggle/working/day13-flow-source/cosmic_black_swan/flows.py
+11.7s	12	Output root: /kaggle/working/day13-flow-recovery
+18.2s	13	Flow device: Tesla T4
+18.2s	14	
+18.2s	15	===== Early-stopped flow refit: binary =====
+47.5s	16	[DONE] binary: best epoch=3, validation NLL=12.5697, test groups=10,000, seconds=29.3
+47.6s	17	90% test coverage: {'period_days': 0.882, 'phase': 0.862, 'depth_primary': 0.888, 'depth_ratio': 0.863, 'duration_fraction': 0.886, 'ellipsoidal_amplitude': 0.867, 'reflection_amplitude': 0.895, 'noise_sigma': 0.868}
+47.6s	18	
+47.6s	19	===== Early-stopped flow refit: zeeman =====
+80.3s	20	[DONE] zeeman: best epoch=10, validation NLL=0.4974, test groups=10,000, seconds=32.7
+80.3s	21	90% test coverage: {'field_gauss': 0.841, 'radial_velocity_km_s': 0.891, 'line_depth': 0.866, 'line_sigma_angstrom': 0.86, 'noise_sigma': 0.862}
+80.3s	22	
+80.3s	23	Both flow refits finished.
+81.0s	24	Saved Day 13 recovery artifacts to: /kaggle/working/day13-flow-recovery
+81.0s	25	family             parameter  previous_day7_90pct_coverage  new_untouched_test_90pct_coverage  new_90pct_coverage_wilson95_low  new_90pct_coverage_wilson95_high  change  new_50pct_coverage  median_90_width_fraction_of_prior
+81.0s	26	binary           period_days                         0.616                              0.882                         0.860527                          0.900549   0.266               0.483                           0.237763
+81.0s	27	binary                 phase                         0.593                              0.862                         0.839234                          0.881996   0.269               0.436                           0.739929
+81.0s	28	binary         depth_primary                         0.702                              0.888                         0.866950                          0.906081   0.186               0.525                           0.247256
+81.0s	29	binary           depth_ratio                         0.678                              0.863                         0.840294                          0.882927   0.185               0.500                           0.827722
+81.0s	30	binary     duration_fraction                         0.714                              0.886                         0.864807                          0.904239   0.172               0.519                           0.406700
+81.0s	31	binary ellipsoidal_amplitude                         0.597                              0.867                         0.844542                          0.886649   0.270               0.506                           0.868357
+81.0s	32	binary  reflection_amplitude                         0.715                              0.895                         0.874464                          0.912513   0.180               0.532                           0.896139
+81.0s	33	binary           noise_sigma                         0.679                              0.868                         0.845605                          0.887579   0.189               0.480                           0.716793
+81.0s	34	zeeman           field_gauss                         0.750                              0.841                         0.817036                          0.862354   0.091               0.481                           0.867010
+81.0s	35	zeeman  radial_velocity_km_s                         0.796                              0.891                         0.870167                          0.908840   0.095               0.504                           0.012253
+81.0s	36	zeeman            line_depth                         0.779                              0.866                         0.843479                          0.885719   0.087               0.477                           0.099947
+81.0s	37	zeeman   line_sigma_angstrom                         0.772                              0.860                         0.837113                          0.880132   0.088               0.521                           0.110079
+81.0s	38	zeeman           noise_sigma                         0.810                              0.862                         0.839234                          0.881996   0.052               0.525                           0.052287
+86.2s	39	/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+86.2s	40	  cells[i][c] = re.sub('\\\\\|', '|', cell)
+86.4s	41	/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+86.4s	42	  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+87.1s	43	[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+87.2s	44	[NbConvertApp] Writing 121412 bytes to __notebook__.ipynb
+89.7s	45	[NbConvertApp] Converting notebook __notebook__.ipynb to html
+90.2s	46	[NbConvertApp] Support files will be in __results___files/
+90.2s	47	[NbConvertApp] Making directory __results___files
+90.2s	48	[NbConvertApp] Writing 340939 bytes to __results__.html

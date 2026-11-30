@@ -1,0 +1,594 @@
+{
+  "created_utc": "2026-11-15T11:57:10.080928+00:00",
+  "source_id": "11521787",
+  "unit_of_analysis": "TIC source with sector-level observations listed separately",
+  "candidate_summary": {
+    "source_id": "11521787",
+    "observation_count": 2,
+    "sector_observations": [
+      {
+        "observation_id": "11521787-s0008-cam2-ccd3",
+        "sector": 8,
+        "camera": 2,
+        "ccd": 3,
+        "ra_deg": 146.433394988377,
+        "dec_deg": -25.797529683879
+      },
+      {
+        "observation_id": "11521787-s0009-cam2-ccd4",
+        "sector": 9,
+        "camera": 2,
+        "ccd": 4,
+        "ra_deg": 146.433394988377,
+        "dec_deg": -25.797529683879
+      }
+    ],
+    "feature_rows": [
+      {
+        "observation_id": "11521787-s0008-cam2-ccd3",
+        "relative_rms": 0.0010888410197717,
+        "relative_robust_sigma": 0.0010640771336906,
+        "standardized_skew": 0.0623667871653545,
+        "standardized_kurtosis": 0.00116353557681,
+        "positive_excursion_sigma": 3.2575099473237312,
+        "negative_excursion_sigma": -2.8640292815208297,
+        "segment_count": 8,
+        "longest_segment_fraction": 0.1719432732847834
+      },
+      {
+        "observation_id": "11521787-s0009-cam2-ccd4",
+        "relative_rms": 0.0010911911606504,
+        "relative_robust_sigma": 0.0010652014294778,
+        "standardized_skew": -0.055231370739838,
+        "standardized_kurtosis": -0.0323897250142164,
+        "positive_excursion_sigma": 2.914783056348428,
+        "negative_excursion_sigma": -3.203368978587845,
+        "segment_count": 8,
+        "longest_segment_fraction": 0.140116242734829
+      }
+    ],
+    "score_components": {
+      "iforest_observations": [
+        {
+          "source_id": "11521787",
+          "observation_id": "11521787-s0009-cam2-ccd4",
+          "sector": 9,
+          "path": "/kaggle/working/cbs-data/raw/tess2019058134432-s0009-0000000011521787-0139-s_lc.fits",
+          "camera": 2,
+          "ccd": 4,
+          "duration_days": 24.238466986527555,
+          "longest_segment_fraction": 0.140116242734829,
+          "median_cadence_days": 0.0013888636383398,
+          "quality_rejected_fraction": 0.0002499218994064,
+          "valid_fraction": 0.8798042557871006,
+          "relative_rms": 0.0010911911606504,
+          "isolation_forest_anomaly_score": -0.057886674972841,
+          "isolation_forest_percentile": 0.9658,
+          "candidate_score_v1": 0.9658
+        },
+        {
+          "source_id": "11521787",
+          "observation_id": "11521787-s0008-cam2-ccd3",
+          "sector": 8,
+          "path": "/kaggle/working/cbs-data/raw/tess2019032160000-s0008-0000000011521787-0136-s_lc.fits",
+          "camera": 2,
+          "ccd": 3,
+          "duration_days": 24.17268192105257,
+          "longest_segment_fraction": 0.1719432732847834,
+          "median_cadence_days": 0.0013889185747757,
+          "quality_rejected_fraction": 7.6651847309539e-05,
+          "valid_fraction": 0.7347226133483525,
+          "relative_rms": 0.0010888410197717,
+          "isolation_forest_anomaly_score": -0.1733337317296931,
+          "isolation_forest_percentile": 0.8547,
+          "candidate_score_v1": 0.8547
+        }
+      ],
+      "transformer_observations": [],
+      "conformal_screen": [],
+      "xgboost_heldout_classification": [],
+      "injection_sensitivity_by_detector_location": [
+        {
+          "sector": 8,
+          "camera": 2,
+          "ccd": 3,
+          "injection_family": "eclipse",
+          "amplitude_sigma": 1.0,
+          "injections": 3,
+          "recall": 0.0,
+          "baseline_threshold_score": 0.1367727799517999,
+          "interpretation": "synthetic-template recovery on sampled real backgrounds; not a complete instrument blind-spot map"
+        },
+        {
+          "sector": 8,
+          "camera": 2,
+          "ccd": 3,
+          "injection_family": "eclipse",
+          "amplitude_sigma": 2.0,
+          "injections": 3,
+          "recall": 0.0,
+          "baseline_threshold_score": 0.1367727799517999,
+          "interpretation": "synthetic-template recovery on sampled real backgrounds; not a complete instrument blind-spot map"
+        },
+        {
+          "sector": 8,
+          "camera": 2,
+          "ccd": 3,
+          "injection_family": "eclipse",
+          "amplitude_sigma": 4.0,
+          "injections": 3,
+          "recall": 0.0,
+          "baseline_threshold_score": 0.1367727799517999,
+          "interpretation": "synthetic-template recovery on sampled real backgrounds; not a complete instrument blind-spot map"
+        },
+        {
+          "sector": 8,
+          "camera": 2,
+          "ccd": 3,
+          "injection_family": "eclipse",
+          "amplitude_sigma": 8.0,
+          "injections": 3,
+          "recall": 0.6666666666666666,
+          "baseline_threshold_score": 0.1367727799517999,
+          "interpretation": "synthetic-template recovery on sampled real backgrounds; not a complete instrument blind-spot map"
+        },
+        {
+          "sector": 8,
+          "camera": 2,
+          "ccd": 3,
+          "injection_family": "flare",
+          "amplitude_sigma": 1.0,
+          "injections": 3,
+          "recall": 0.0,
+          "baseline_threshold_score": 0.1367727799517999,
+          "interpretation": "synthetic-template recovery on sampled real backgrounds; not a complete instrument blind-spot map"
+        },
+        {
+          "sector": 8,
+          "camera": 2,
+          "ccd": 3,
+          "injection_family": "flare",
+          "amplitude_sigma": 2.0,
+          "injections": 3,
+          "recall": 0.0,
+          "baseline_threshold_score": 0.1367727799517999,
+          "interpretation": "synthetic-template recovery on sampled real backgrounds; not a complete instrument blind-spot map"
+        },
+        {
+          "sector": 8,
+          "camera": 2,
+          "ccd": 3,
+          "injection_family": "flare",
+          "amplitude_sigma": 4.0,
+          "injections": 3,
+          "recall": 0.0,
+          "baseline_threshold_score": 0.1367727799517999,
+          "interpretation": "synthetic-template recovery on sampled real backgrounds; not a complete instrument blind-spot map"
+        },
+        {
+          "sector": 8,
+          "camera": 2,
+          "ccd": 3,
+          "injection_family": "flare",
+          "amplitude_sigma": 8.0,
+          "injections": 3,
+          "recall": 1.0,
+          "baseline_threshold_score": 0.1367727799517999,
+          "interpretation": "synthetic-template recovery on sampled real backgrounds; not a complete instrument blind-spot map"
+        },
+        {
+          "sector": 8,
+          "camera": 2,
+          "ccd": 3,
+          "injection_family": "periodic",
+          "amplitude_sigma": 1.0,
+          "injections": 3,
+          "recall": 0.0,
+          "baseline_threshold_score": 0.1367727799517999,
+          "interpretation": "synthetic-template recovery on sampled real backgrounds; not a complete instrument blind-spot map"
+        },
+        {
+          "sector": 8,
+          "camera": 2,
+          "ccd": 3,
+          "injection_family": "periodic",
+          "amplitude_sigma": 2.0,
+          "injections": 3,
+          "recall": 0.0,
+          "baseline_threshold_score": 0.1367727799517999,
+          "interpretation": "synthetic-template recovery on sampled real backgrounds; not a complete instrument blind-spot map"
+        },
+        {
+          "sector": 8,
+          "camera": 2,
+          "ccd": 3,
+          "injection_family": "periodic",
+          "amplitude_sigma": 4.0,
+          "injections": 3,
+          "recall": 1.0,
+          "baseline_threshold_score": 0.1367727799517999,
+          "interpretation": "synthetic-template recovery on sampled real backgrounds; not a complete instrument blind-spot map"
+        },
+        {
+          "sector": 8,
+          "camera": 2,
+          "ccd": 3,
+          "injection_family": "periodic",
+          "amplitude_sigma": 8.0,
+          "injections": 3,
+          "recall": 1.0,
+          "baseline_threshold_score": 0.1367727799517999,
+          "interpretation": "synthetic-template recovery on sampled real backgrounds; not a complete instrument blind-spot map"
+        },
+        {
+          "sector": 8,
+          "camera": 2,
+          "ccd": 3,
+          "injection_family": "step_artifact",
+          "amplitude_sigma": 1.0,
+          "injections": 3,
+          "recall": 0.0,
+          "baseline_threshold_score": 0.1367727799517999,
+          "interpretation": "synthetic-template recovery on sampled real backgrounds; not a complete instrument blind-spot map"
+        },
+        {
+          "sector": 8,
+          "camera": 2,
+          "ccd": 3,
+          "injection_family": "step_artifact",
+          "amplitude_sigma": 2.0,
+          "injections": 3,
+          "recall": 0.0,
+          "baseline_threshold_score": 0.1367727799517999,
+          "interpretation": "synthetic-template recovery on sampled real backgrounds; not a complete instrument blind-spot map"
+        },
+        {
+          "sector": 8,
+          "camera": 2,
+          "ccd": 3,
+          "injection_family": "step_artifact",
+          "amplitude_sigma": 4.0,
+          "injections": 3,
+          "recall": 1.0,
+          "baseline_threshold_score": 0.1367727799517999,
+          "interpretation": "synthetic-template recovery on sampled real backgrounds; not a complete instrument blind-spot map"
+        },
+        {
+          "sector": 8,
+          "camera": 2,
+          "ccd": 3,
+          "injection_family": "step_artifact",
+          "amplitude_sigma": 8.0,
+          "injections": 3,
+          "recall": 1.0,
+          "baseline_threshold_score": 0.1367727799517999,
+          "interpretation": "synthetic-template recovery on sampled real backgrounds; not a complete instrument blind-spot map"
+        },
+        {
+          "sector": 9,
+          "camera": 2,
+          "ccd": 4,
+          "injection_family": "eclipse",
+          "amplitude_sigma": 1.0,
+          "injections": 2,
+          "recall": 0.0,
+          "baseline_threshold_score": 0.1367727799517999,
+          "interpretation": "synthetic-template recovery on sampled real backgrounds; not a complete instrument blind-spot map"
+        },
+        {
+          "sector": 9,
+          "camera": 2,
+          "ccd": 4,
+          "injection_family": "eclipse",
+          "amplitude_sigma": 2.0,
+          "injections": 2,
+          "recall": 0.0,
+          "baseline_threshold_score": 0.1367727799517999,
+          "interpretation": "synthetic-template recovery on sampled real backgrounds; not a complete instrument blind-spot map"
+        },
+        {
+          "sector": 9,
+          "camera": 2,
+          "ccd": 4,
+          "injection_family": "eclipse",
+          "amplitude_sigma": 4.0,
+          "injections": 2,
+          "recall": 0.0,
+          "baseline_threshold_score": 0.1367727799517999,
+          "interpretation": "synthetic-template recovery on sampled real backgrounds; not a complete instrument blind-spot map"
+        },
+        {
+          "sector": 9,
+          "camera": 2,
+          "ccd": 4,
+          "injection_family": "eclipse",
+          "amplitude_sigma": 8.0,
+          "injections": 2,
+          "recall": 1.0,
+          "baseline_threshold_score": 0.1367727799517999,
+          "interpretation": "synthetic-template recovery on sampled real backgrounds; not a complete instrument blind-spot map"
+        },
+        {
+          "sector": 9,
+          "camera": 2,
+          "ccd": 4,
+          "injection_family": "flare",
+          "amplitude_sigma": 1.0,
+          "injections": 2,
+          "recall": 0.0,
+          "baseline_threshold_score": 0.1367727799517999,
+          "interpretation": "synthetic-template recovery on sampled real backgrounds; not a complete instrument blind-spot map"
+        },
+        {
+          "sector": 9,
+          "camera": 2,
+          "ccd": 4,
+          "injection_family": "flare",
+          "amplitude_sigma": 2.0,
+          "injections": 2,
+          "recall": 0.0,
+          "baseline_threshold_score": 0.1367727799517999,
+          "interpretation": "synthetic-template recovery on sampled real backgrounds; not a complete instrument blind-spot map"
+        },
+        {
+          "sector": 9,
+          "camera": 2,
+          "ccd": 4,
+          "injection_family": "flare",
+          "amplitude_sigma": 4.0,
+          "injections": 2,
+          "recall": 0.0,
+          "baseline_threshold_score": 0.1367727799517999,
+          "interpretation": "synthetic-template recovery on sampled real backgrounds; not a complete instrument blind-spot map"
+        },
+        {
+          "sector": 9,
+          "camera": 2,
+          "ccd": 4,
+          "injection_family": "flare",
+          "amplitude_sigma": 8.0,
+          "injections": 2,
+          "recall": 1.0,
+          "baseline_threshold_score": 0.1367727799517999,
+          "interpretation": "synthetic-template recovery on sampled real backgrounds; not a complete instrument blind-spot map"
+        },
+        {
+          "sector": 9,
+          "camera": 2,
+          "ccd": 4,
+          "injection_family": "periodic",
+          "amplitude_sigma": 1.0,
+          "injections": 2,
+          "recall": 0.0,
+          "baseline_threshold_score": 0.1367727799517999,
+          "interpretation": "synthetic-template recovery on sampled real backgrounds; not a complete instrument blind-spot map"
+        },
+        {
+          "sector": 9,
+          "camera": 2,
+          "ccd": 4,
+          "injection_family": "periodic",
+          "amplitude_sigma": 2.0,
+          "injections": 2,
+          "recall": 0.0,
+          "baseline_threshold_score": 0.1367727799517999,
+          "interpretation": "synthetic-template recovery on sampled real backgrounds; not a complete instrument blind-spot map"
+        },
+        {
+          "sector": 9,
+          "camera": 2,
+          "ccd": 4,
+          "injection_family": "periodic",
+          "amplitude_sigma": 4.0,
+          "injections": 2,
+          "recall": 1.0,
+          "baseline_threshold_score": 0.1367727799517999,
+          "interpretation": "synthetic-template recovery on sampled real backgrounds; not a complete instrument blind-spot map"
+        },
+        {
+          "sector": 9,
+          "camera": 2,
+          "ccd": 4,
+          "injection_family": "periodic",
+          "amplitude_sigma": 8.0,
+          "injections": 2,
+          "recall": 1.0,
+          "baseline_threshold_score": 0.1367727799517999,
+          "interpretation": "synthetic-template recovery on sampled real backgrounds; not a complete instrument blind-spot map"
+        },
+        {
+          "sector": 9,
+          "camera": 2,
+          "ccd": 4,
+          "injection_family": "step_artifact",
+          "amplitude_sigma": 1.0,
+          "injections": 2,
+          "recall": 0.0,
+          "baseline_threshold_score": 0.1367727799517999,
+          "interpretation": "synthetic-template recovery on sampled real backgrounds; not a complete instrument blind-spot map"
+        },
+        {
+          "sector": 9,
+          "camera": 2,
+          "ccd": 4,
+          "injection_family": "step_artifact",
+          "amplitude_sigma": 2.0,
+          "injections": 2,
+          "recall": 0.0,
+          "baseline_threshold_score": 0.1367727799517999,
+          "interpretation": "synthetic-template recovery on sampled real backgrounds; not a complete instrument blind-spot map"
+        },
+        {
+          "sector": 9,
+          "camera": 2,
+          "ccd": 4,
+          "injection_family": "step_artifact",
+          "amplitude_sigma": 4.0,
+          "injections": 2,
+          "recall": 1.0,
+          "baseline_threshold_score": 0.1367727799517999,
+          "interpretation": "synthetic-template recovery on sampled real backgrounds; not a complete instrument blind-spot map"
+        },
+        {
+          "sector": 9,
+          "camera": 2,
+          "ccd": 4,
+          "injection_family": "step_artifact",
+          "amplitude_sigma": 8.0,
+          "injections": 2,
+          "recall": 1.0,
+          "baseline_threshold_score": 0.1367727799517999,
+          "interpretation": "synthetic-template recovery on sampled real backgrounds; not a complete instrument blind-spot map"
+        }
+      ]
+    },
+    "score_semantics": "within-run ranks and model residuals only; not probabilities or calibrated false-discovery estimates"
+  },
+  "catalog_queries": [
+    {
+      "evidence_id": "SIMBAD:11521787",
+      "catalog": "SIMBAD",
+      "queried_at_utc": "2026-11-15T11:57:05.847586+00:00",
+      "query": "TIC 11521787",
+      "query_method": "live 5 arcsec coordinate cone",
+      "mirror": "simbad.harvard.edu",
+      "status": "query_succeeded",
+      "center_icrs_deg": {
+        "ra": 146.433394988377,
+        "dec": -25.797529683879
+      },
+      "record_count_returned": 1,
+      "records": [
+        {
+          "main_id": "CD-25  7466",
+          "ra": 146.43339445557,
+          "dec": -25.79752979663,
+          "coo_err_maj": 0.007799999788403511,
+          "coo_err_min": 0.013899999670684338,
+          "coo_err_angle": 90,
+          "coo_wavelength": "O",
+          "coo_bibcode": "2020yCat.1350....0G"
+        }
+      ],
+      "source_url": "https://simbad.harvard.edu/simbad/sim-script"
+    },
+    {
+      "evidence_id": "VIZIER-GAIA-DR3:146.433395:-25.797530",
+      "catalog": "VizieR I/355/gaiadr3 (Gaia DR3)",
+      "status": "query_succeeded",
+      "queried_at_utc": "2026-11-15T11:57:07.863295+00:00",
+      "query_method": "live VizieR ASU TSV cone search",
+      "mirror": "vizier.cfa.harvard.edu",
+      "endpoint": "/viz-bin/asu-tsv",
+      "center_icrs_deg": {
+        "ra": 146.433394988377,
+        "dec": -25.797529683879
+      },
+      "radius_arcsec": 5.0,
+      "http_status": 200,
+      "record_count_returned": 1,
+      "records": [
+        {
+          "Source": "5658447377568102272",
+          "RA_ICRS": "146.43335308852",
+          "DE_ICRS": "-25.79758437114",
+          "Gmag": "9.111685"
+        }
+      ],
+      "raw_response_preview": "#\n#   VizieR Astronomical Server vizier.cfa.harvard.edu\n#    Date: 2026-11-15T11:57:08 [V7.6.1]\n#   In case of problem, please report to:\tcds-question@unistra.fr\n#\n#\n#Coosys\tJ2000:\teq_FK5 J2000\n#INFO\tservice_protocol=ASU\t  IVOID of the protocol through which the data was retrieved\n#INFO\trequest_date=2026-11-15T11:57:08\t  Query execution date\n#INFO\trequest=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c.ra=146.43339499&-c.dec=-25.79752968&-c.rs=5&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag&-out.max=5\t  Full request URL\n#INFO\tcontact=cds-question@unistra.fr\t  Email or URL to contact publisher\n#INFO\tserver_software=VizieR/7.6.1\t  Software version\n#INFO\tpublisher=CDS\t  Data centre that produced the VOTable\n#INFO\t-c=146.433395-25.797530,rs=5.\t\n#Constraint -out.max=5\n\n#RESOURCE=yCat_1355\n#Name: I/355\n#Title: Gaia DR3 Part 1. Main source (Gaia Collaboration, 2022)\n#INFO\tivoid=ivo://cds.vizier/i/355\t    IVOID of underlying data collection\n#INFO\tdata_ivoid=ivo://cds.vizier/i/355\t    IVOID of underlying data collection\n#INFO\tcreator=Gaia collaboration\t    First author or institution\n#INFO\tcites=bibcode:2022yCat.1355....0G\t    Bibcode of the dataset\n#INFO\tjournal=yCat\t    Journal name\n#INFO\toriginal_date=2022\t    Year of the article publication\n#INFO\treference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/355\t    Dataset landing page\n#INFO\tcitation=doi:10.26093/cds/vizier.1355\t    Dataset identifier that can be used for citation\n#INFO\tpublication_date=2024-12-12\t    Date of first publication in the data centre\n#INFO\trights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html\t    Licence URI\n#Coosys\tH_2016.000:\tICRS\n#Table\tI_355_gaiadr3:\n#Name: I/355/gaiadr3\n#Title: Gaia DR3 source catalog (1811709771 sources)\n#Column\tSource\t(I19)\tUnique source identi",
+      "source_url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c.ra=146.43339499&-c.dec=-25.79752968&-c.rs=5&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag&-out.max=5",
+      "attempt_errors_before_success": [],
+      "seconds": 1.15
+    }
+  ],
+  "pixel_audit": {
+    "status": "not_run",
+    "note": "Review TESS target-pixel files for aperture contamination and nearby sources."
+  },
+  "interpretation": "Triage dossier only. Lack of catalog matches is not a normal label or a discovery claim.",
+  "llm": {
+    "model": "gemini-3.5-flash-lite",
+    "status": "generated",
+    "error": null,
+    "gemini_tool_calls": 2,
+    "evidence_mode": "gemini_function_tools",
+    "tool_trace": [
+      {
+        "evidence_id": "SIMBAD:11521787",
+        "catalog": "SIMBAD",
+        "queried_at_utc": "2026-11-15T11:57:05.847586+00:00",
+        "query": "TIC 11521787",
+        "query_method": "live 5 arcsec coordinate cone",
+        "mirror": "simbad.harvard.edu",
+        "status": "query_succeeded",
+        "center_icrs_deg": {
+          "ra": 146.433394988377,
+          "dec": -25.797529683879
+        },
+        "record_count_returned": 1,
+        "records": [
+          {
+            "main_id": "CD-25  7466",
+            "ra": 146.43339445557,
+            "dec": -25.79752979663,
+            "coo_err_maj": 0.007799999788403511,
+            "coo_err_min": 0.013899999670684338,
+            "coo_err_angle": 90,
+            "coo_wavelength": "O",
+            "coo_bibcode": "2020yCat.1350....0G"
+          }
+        ],
+        "source_url": "https://simbad.harvard.edu/simbad/sim-script"
+      },
+      {
+        "evidence_id": "VIZIER-GAIA-DR3:146.433395:-25.797530",
+        "catalog": "VizieR I/355/gaiadr3 (Gaia DR3)",
+        "status": "query_succeeded",
+        "queried_at_utc": "2026-11-15T11:57:07.863295+00:00",
+        "query_method": "live VizieR ASU TSV cone search",
+        "mirror": "vizier.cfa.harvard.edu",
+        "endpoint": "/viz-bin/asu-tsv",
+        "center_icrs_deg": {
+          "ra": 146.433394988377,
+          "dec": -25.797529683879
+        },
+        "radius_arcsec": 5.0,
+        "http_status": 200,
+        "record_count_returned": 1,
+        "records": [
+          {
+            "Source": "5658447377568102272",
+            "RA_ICRS": "146.43335308852",
+            "DE_ICRS": "-25.79758437114",
+            "Gmag": "9.111685"
+          }
+        ],
+        "raw_response_preview": "#\n#   VizieR Astronomical Server vizier.cfa.harvard.edu\n#    Date: 2026-11-15T11:57:08 [V7.6.1]\n#   In case of problem, please report to:\tcds-question@unistra.fr\n#\n#\n#Coosys\tJ2000:\teq_FK5 J2000\n#INFO\tservice_protocol=ASU\t  IVOID of the protocol through which the data was retrieved\n#INFO\trequest_date=2026-11-15T11:57:08\t  Query execution date\n#INFO\trequest=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c.ra=146.43339499&-c.dec=-25.79752968&-c.rs=5&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag&-out.max=5\t  Full request URL\n#INFO\tcontact=cds-question@unistra.fr\t  Email or URL to contact publisher\n#INFO\tserver_software=VizieR/7.6.1\t  Software version\n#INFO\tpublisher=CDS\t  Data centre that produced the VOTable\n#INFO\t-c=146.433395-25.797530,rs=5.\t\n#Constraint -out.max=5\n\n#RESOURCE=yCat_1355\n#Name: I/355\n#Title: Gaia DR3 Part 1. Main source (Gaia Collaboration, 2022)\n#INFO\tivoid=ivo://cds.vizier/i/355\t    IVOID of underlying data collection\n#INFO\tdata_ivoid=ivo://cds.vizier/i/355\t    IVOID of underlying data collection\n#INFO\tcreator=Gaia collaboration\t    First author or institution\n#INFO\tcites=bibcode:2022yCat.1355....0G\t    Bibcode of the dataset\n#INFO\tjournal=yCat\t    Journal name\n#INFO\toriginal_date=2022\t    Year of the article publication\n#INFO\treference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/I/355\t    Dataset landing page\n#INFO\tcitation=doi:10.26093/cds/vizier.1355\t    Dataset identifier that can be used for citation\n#INFO\tpublication_date=2024-12-12\t    Date of first publication in the data centre\n#INFO\trights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html\t    Licence URI\n#Coosys\tH_2016.000:\tICRS\n#Table\tI_355_gaiadr3:\n#Name: I/355/gaiadr3\n#Title: Gaia DR3 source catalog (1811709771 sources)\n#Column\tSource\t(I19)\tUnique source identi",
+        "source_url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c.ra=146.43339499&-c.dec=-25.79752968&-c.rs=5&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag&-out.max=5",
+        "attempt_errors_before_success": [],
+        "seconds": 1.15
+      }
+    ],
+    "narrative": {
+      "summary": "TESS candidate TIC 11521787 was investigated using SIMBAD and VizieR Gaia DR3 lookups. SIMBAD returned a matching record corresponding to CD-25 7466, and Gaia DR3 identified a single optical source within the 5 arcsec cone search radius.",
+      "claims": [
+        {
+          "text": "SIMBAD returned a matching catalog entry (CD-25 7466) for TIC 11521787.",
+          "evidence_ids": [
+            "SIMBAD:11521787"
+          ],
+          "citation_ids_valid": true
+        },
+        {
+          "text": "VizieR Gaia DR3 returned a single source within the search radius.",
+          "evidence_ids": [
+            "VIZIER-GAIA-DR3:146.433395:-25.797530"
+          ],
+          "citation_ids_valid": true
+        }
+      ],
+      "unresolved": []
+    },
+    "raw_text": "```json\n{\n  \"summary\": \"TESS candidate TIC 11521787 was investigated using SIMBAD and VizieR Gaia DR3 lookups. SIMBAD returned a matching record corresponding to CD-25 7466, and Gaia DR3 identified a single optical source within the 5 arcsec cone search radius.\",\n  \"claims\": [\n    {\n      \"text\": \"SIMBAD returned a matching catalog entry (CD-25 7466) for TIC 11521787.\",\n      \"evidence_ids\": [\n        \"SIMBAD:11521787\"\n      ]\n    },\n    {\n      \"text\": \"VizieR Gaia DR3 returned a single source within the search radius.\",\n      \"evidence_ids\": [\n        \"VIZIER-GAIA-DR3:146.433395:-25.797530\"\n      ]\n    }\n  ],\n  \"unresolved\": []\n}\n```"
+  }
+}

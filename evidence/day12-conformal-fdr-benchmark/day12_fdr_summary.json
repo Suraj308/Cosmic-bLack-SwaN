@@ -1,0 +1,58 @@
+{
+  "created_utc": "2026-11-15T14:38:23.087897+00:00",
+  "source_data": "/kaggle/input/notebooks/urajkaushik/cosmic-20000-swan-v2/cbs-data",
+  "project_source": "/kaggle/input/notebooks/urajkaushik/cosmic-swan-4/cbs-project-src",
+  "split_seed": 20261115,
+  "train_sources": 9870,
+  "calibration_sources": 3290,
+  "heldout_background_sources": 3290,
+  "catalog_size": 500,
+  "replicates": 100,
+  "injected_fraction": 0.1,
+  "injection_families": [
+    "eclipse",
+    "flare",
+    "periodic",
+    "step_artifact"
+  ],
+  "amplitudes_sigma": [
+    1.0,
+    2.0,
+    4.0,
+    8.0
+  ],
+  "calibration_method": "split-conformal upper-tail p-values from non-injected calibration backgrounds",
+  "multiple_testing_method": "Benjamini-Yekutieli, valid under arbitrary dependence when each null p-value is super-uniform",
+  "null_definition": "a held-out TESS background with no added synthetic injection",
+  "interpretation_limit": "This estimates FDR for detecting added synthetic templates on sampled TESS backgrounds. Backgrounds can contain natural variability, so this is not a measured astrophysical false discovery rate for the full real TESS catalog.",
+  "summary": [
+    {
+      "q_target": 0.05,
+      "empirical_mean_FDR": 0.0,
+      "FDR_monte_carlo_95pct_interval_low": 0.0,
+      "FDR_monte_carlo_95pct_interval_high": 0.0,
+      "mean_power_for_injected_signals": 0.0,
+      "mean_discoveries_per_catalog": 0.0,
+      "fraction_catalogs_with_any_discovery": 0.0,
+      "point_estimate_at_or_below_q": true,
+      "empirical_screen_pass_95pct_upper_bound": true
+    },
+    {
+      "q_target": 0.1,
+      "empirical_mean_FDR": 0.0018181818181818182,
+      "FDR_monte_carlo_95pct_interval_low": 0.0,
+      "FDR_monte_carlo_95pct_interval_high": 0.005454545454545454,
+      "mean_power_for_injected_signals": 0.004,
+      "mean_discoveries_per_catalog": 0.22,
+      "fraction_catalogs_with_any_discovery": 0.02,
+      "point_estimate_at_or_below_q": true,
+      "empirical_screen_pass_95pct_upper_bound": true
+    }
+  ],
+  "outputs": [
+    "day12_fdr_summary.json",
+    "day12_fdr_summary.csv",
+    "day12_fdr_catalog_metrics.csv",
+    "day12_fdr_test_predictions.csv"
+  ]
+}

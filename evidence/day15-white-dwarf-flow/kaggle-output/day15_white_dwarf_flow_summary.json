@@ -1,0 +1,92 @@
+{
+  "created_utc": "2026-11-16T15:05:38.198589+00:00",
+  "source_simulation_dir": "/kaggle/input/notebooks/urajkaushik/cosmic-swan-bayesian/day7-physics-20261015T164004Z-37bf8b/simulations/white_dwarf",
+  "source_metadata": {
+    "created_utc": "2026-10-15T16:40:55.819295+00:00",
+    "family": "white_dwarf",
+    "parameter_draws_unique": 100000,
+    "noise_realizations_per_draw": 1,
+    "simulated_observation_count": 100000,
+    "seed": 702,
+    "prior_sampling": "independent random draws from the declared family-specific training priors",
+    "boundary_stress_cases": "not included; generate and report separately from posterior-training draws",
+    "observation_axis": "observed_radius_solar, radius_uncertainty_solar",
+    "observation_shape": [
+      100000,
+      2
+    ],
+    "sequence_length": 1297,
+    "input_representation": "observed radius and radius uncertainty in solar units",
+    "files": [
+      "parameters.csv",
+      "observations.npy"
+    ],
+    "observation_columns": [
+      "observed_radius_solar",
+      "radius_uncertainty_solar"
+    ],
+    "notes": "zero-temperature Nauenberg mass-radius approximation with noisy radius measurements"
+  },
+  "family": "white_dwarf",
+  "model": "one-dimensional conditional affine normalizing flow; Gaussian base transformed through a learned affine map and bounded logistic mass transform",
+  "target": "mass_solar",
+  "context": [
+    "observed_radius_solar",
+    "radius_uncertainty_solar"
+  ],
+  "prior_bounds_solar": [
+    0.15,
+    1.35
+  ],
+  "split": {
+    "unit": "parameter_id groups",
+    "train_groups": 80000,
+    "validation_groups": 10000,
+    "untouched_test_groups": 10000,
+    "train_rows": 80000,
+    "validation_rows": 10000,
+    "test_rows": 10000
+  },
+  "training": {
+    "device": "cpu",
+    "epochs_requested": 120,
+    "epochs_run": 120,
+    "best_epoch": 114,
+    "best_validation_nll": -0.46214887499809265,
+    "seconds": 107.98723244667053
+  },
+  "flow_coverage": {
+    "50pct": 0.5057,
+    "50pct_group_bootstrap_95_ci": [
+      0.4954975,
+      0.515
+    ],
+    "90pct": 0.9136,
+    "90pct_group_bootstrap_95_ci": [
+      0.9079,
+      0.9188
+    ]
+  },
+  "grid_reference_90pct_coverage": 0.9022,
+  "grid_reference_90pct_group_bootstrap_95_ci": [
+    0.8963,
+    0.9080025
+  ],
+  "flow_vs_grid_reference": {
+    "median_absolute_difference_in_posterior_median_solar": 0.005122186606079215,
+    "ratio_of_median_90pct_interval_widths_flow_over_grid": 0.9814030747084832
+  },
+  "interpretation": [
+    "All coverage and reference comparisons use synthetic held-out draws from the saved Day 7 simulator.",
+    "The reference uses the same zero-temperature Nauenberg mass-radius relation, uniform mass prior, and Gaussian radius error as the simulator; it is not an independent physical validation.",
+    "This single-parameter flow demonstrates a conditional normalizing-flow approximation for the white-dwarf mass-radius family; it does not prove real-star calibration or correct temperature/composition modeling."
+  ],
+  "outputs": [
+    "day15_white_dwarf_conditional_flow.pt",
+    "day15_white_dwarf_flow_coverage.csv",
+    "day15_white_dwarf_flow_posterior_comparison.csv",
+    "day15_white_dwarf_flow_training_history.csv",
+    "day15_white_dwarf_flow_summary.json",
+    "day15_white_dwarf_flow_diagnostics.png"
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "created_utc": "2026-11-15T18:21:15.511752+00:00",
+  "model": "conditional RealNVP",
+  "family": "zeeman",
+  "source_group_split": "80% train, 10% validation, 10% untouched test by unique parameter_id so noise realizations of the same draw stay together",
+  "parameter_draws_unique": 100000,
+  "noise_realizations_per_draw": 1,
+  "training_records": 80000,
+  "validation_records": 10000,
+  "test_records": 10000,
+  "best_epoch": 10,
+  "best_validation_nll": 0.497351735830307,
+  "epochs_requested": 60,
+  "epochs_run": 16,
+  "early_stopping_patience": 6,
+  "eval_parameter_draws": 1000,
+  "posterior_samples_per_eval_draw": 512,
+  "heldout_interval_coverage": {
+    "field_gauss": {
+      "interval_50_empirical_coverage": 0.481,
+      "interval_90_empirical_coverage": 0.841,
+      "median_90_interval_width": 17340.198822021484,
+      "median_90_width_fraction_of_prior_range": 0.8670099411010742
+    },
+    "radial_velocity_km_s": {
+      "interval_50_empirical_coverage": 0.504,
+      "interval_90_empirical_coverage": 0.891,
+      "median_90_interval_width": 6.126340484619149,
+      "median_90_width_fraction_of_prior_range": 0.0122526809692383
+    },
+    "line_depth": {
+      "interval_50_empirical_coverage": 0.477,
+      "interval_90_empirical_coverage": 0.866,
+      "median_90_interval_width": 0.07496030535548928,
+      "median_90_width_fraction_of_prior_range": 0.09994707380731904
+    },
+    "line_sigma_angstrom": {
+      "interval_50_empirical_coverage": 0.521,
+      "interval_90_empirical_coverage": 0.86,
+      "median_90_interval_width": 0.13759885430336,
+      "median_90_width_fraction_of_prior_range": 0.11007908344268799
+    },
+    "noise_sigma": {
+      "interval_50_empirical_coverage": 0.525,
+      "interval_90_empirical_coverage": 0.862,
+      "median_90_interval_width": 0.0020653397352560325,
+      "median_90_width_fraction_of_prior_range": 0.05228708190521601
+    }
+  },
+  "input_representation": "normalized synthetic spectrum on a uniform Angstrom grid",
+  "interpretation": "synthetic prior-predictive approximation only; the simulator input is not the real-TESS feature sequence",
+  "model_file": "/kaggle/working/day13-flow-recovery/zeeman/conditional_realnvp.pt",
+  "training_history": [
+    {
+      "epoch": 1,
+      "train_nll": 6.378617437579964,
+      "validation_nll": 4.51873254776001
+    },
+    {
+      "epoch": 2,
+      "train_nll": 3.4218651252456858,
+      "validation_nll": 3.2847824096679688
+    },
+    {
+      "epoch": 3,
+      "train_nll": 2.0688503890097896,
+      "validation_nll": 2.699169158935547
+    },
+    {
+      "epoch": 4,
+      "train_nll": 1.046655563236792,
+      "validation_nll": 1.8026050329208374
+    },
+    {
+      "epoch": 5,
+      "train_nll": 0.3988865658499395,
+      "validation_nll": 1.8010071516036987
+    },
+    {
+      "epoch": 6,
+      "train_nll": -0.06496907857871509,
+      "validation_nll": 0.9457221627235413
+    },
+    {
+      "epoch": 7,
+      "train_nll": -0.6673146290115163,
+      "validation_nll": 2.0792031288146973
+    },
+    {
+      "epoch": 8,
+      "train_nll": -0.6428121218952951,
+      "validation_nll": 1.3895714282989502
+    },
+    {
+      "epoch": 9,
+      "train_nll": -0.7881623793723462,
+      "validation_nll": 1.3120425939559937
+    },
+    {
+      "epoch": 10,
+      "train_nll": -0.8668906830156906,
+      "validation_nll": 0.497351735830307
+    },
+    {
+      "epoch": 11,
+      "train_nll": -1.8520607925668549,
+      "validation_nll": 0.5345919132232666
+    },
+    {
+      "epoch": 12,
+      "train_nll": -2.347455850130395,
+      "validation_nll": 1.0826574563980103
+    },
+    {
+      "epoch": 13,
+      "train_nll": -2.2355610954610605,
+      "validation_nll": 1.2859655618667603
+    },
+    {
+      "epoch": 14,
+      "train_nll": -2.0005857340897184,
+      "validation_nll": 0.8653961420059204
+    },
+    {
+      "epoch": 15,
+      "train_nll": -2.5403379760211027,
+      "validation_nll": 1.7899253368377686
+    },
+    {
+      "epoch": 16,
+      "train_nll": -2.676652742337577,
+      "validation_nll": 1.806435465812683
+    }
+  ]
+}

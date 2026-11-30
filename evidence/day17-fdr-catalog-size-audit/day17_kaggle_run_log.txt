@@ -1,0 +1,46 @@
+Successfully ran in 31.3s
+Accelerator
+None
+
+Environment
+Latest Container Image
+
+Output
+497.69 kB
+
+Time
+#
+Log Message
+9.3s	1	0.00s - Debugger warning: It seems that frozen modules are being used, which may
+9.3s	2	0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+9.3s	3	0.00s - to python to disable frozen modules.
+9.3s	4	0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+10.1s	5	0.00s - Debugger warning: It seems that frozen modules are being used, which may
+10.1s	6	0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+10.1s	7	0.00s - to python to disable frozen modules.
+10.1s	8	0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+14.3s	9	[PASS] Day 12 predictions: /kaggle/input/notebooks/urajkaushik/cosmic-swan-finale-5/day12-conformal-fdr-benchmark/day12_fdr_test_predictions.csv
+14.3s	10	[PASS] Day 12 summary: /kaggle/input/notebooks/urajkaushik/cosmic-swan-finale-5/day12-conformal-fdr-benchmark/day12_fdr_summary.json
+14.3s	11	[PASS] Replicates=100, original family size=500, calibration sources=3,290, nominal p-value floor≈0.000303859
+14.3s	12	[PASS] Each parent catalog has the declared 10% injection fraction.
+21.5s	13	Saved Day 17 artifacts under: /kaggle/working/day17-fdr-catalog-size-audit
+21.5s	14	 catalog_size  q_target  parent_replicates  subcatalogs_per_parent  mean_FDR  FDR_cluster_bootstrap_95_low  FDR_cluster_bootstrap_95_high  mean_injection_power  power_cluster_bootstrap_95_low  power_cluster_bootstrap_95_high  mean_discoveries_per_catalog  fraction_subcatalogs_with_any_discovery  empirical_mean_FDR_at_or_below_q
+21.5s	15	           50      0.05                100                      20  0.006000                      0.003081                       0.009583               0.04340                        0.036100                         0.051103                        0.2305                                   0.1075                              True
+21.5s	16	           50      0.10                100                      20  0.023167                      0.015458                       0.031626               0.11820                        0.108298                         0.128400                        0.6310                                   0.4865                              True
+21.5s	17	          100      0.05                100                      20  0.001367                      0.000450                       0.002692               0.01075                        0.007300                         0.014700                        0.1135                                   0.0265                              True
+21.5s	18	          100      0.10                100                      20  0.020130                      0.012276                       0.029285               0.07950                        0.070599                         0.088500                        0.8465                                   0.3480                              True
+21.5s	19	          200      0.05                100                      20  0.000000                      0.000000                       0.000000               0.00060                        0.000000                         0.001400                        0.0120                                   0.0015                              True
+21.5s	20	          200      0.10                100                      20  0.007064                      0.003768                       0.010977               0.04575                        0.037075                         0.054500                        0.9470                                   0.2125                              True
+21.5s	21	          500      0.05                100                       1  0.000000                      0.000000                       0.000000               0.00000                        0.000000                         0.000000                        0.0000                                   0.0000                              True
+21.5s	22	          500      0.10                100                       1  0.001818                      0.000000                       0.005455               0.00400                        0.000000                         0.010200                        0.2200                                   0.0200                              True
+21.5s	23	Scope: synthetic-injection family-size sensitivity only; prespecify family size before seeing p-values.
+25.1s	24	/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+25.1s	25	  cells[i][c] = re.sub('\\\\\|', '|', cell)
+25.3s	26	/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+25.3s	27	  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+26.2s	28	[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+26.3s	29	[NbConvertApp] Writing 82547 bytes to __notebook__.ipynb
+29.6s	30	[NbConvertApp] Converting notebook __notebook__.ipynb to html
+30.3s	31	[NbConvertApp] Support files will be in __results___files/
+30.3s	32	[NbConvertApp] Making directory __results___files
+30.3s	33	[NbConvertApp] Writing 340031 bytes to __results__.html
